@@ -46,9 +46,9 @@ source_check: 一部照合
 
 ## 重要な引用
 
-> Findings suggest that early teacher expectations in the domain of reading ...
+> accurately low expectations. ... (German language: 33.85%, mathematics: 37.08%; models not displayed)
 
-英語の定型の引用は置かない。次の数字を原典で確かめた。Hinnant ほか：「minority boys. This relation was positive and marginally significant (β = .19, p = .088)」（読み・結果の節）。Gentrup ほか：期待で説明された分は「German language: 33.85%, mathematics: 37.08%」（p. 7）、読み「model 1, β = 0.21, p < .001」（p. 9）。Wang ほか：「Of the remaining 257 citations, full-texts were retrieved」「144 studies met all the criteria」（方法）。
+英語の長い引用は置かず、確かめた原文の断片を並べる。Hinnant ほか（読みの結果の節）：「minority boys. This relation was positive and marginally significant (β = .19, p = .088)」。Gentrup ほか（p. 7・p. 9）：期待で説明された分は「German language: 33.85%, mathematics: 37.08%」、読みは「model 1, β = 0.21, p < .001」。Wang ほか（方法）：「Of the remaining 257 citations, full-texts were retrieved」「144 studies met all the criteria」。
 
 ## 根拠の範囲と注意
 
@@ -63,6 +63,7 @@ source_check: 一部照合
 年度はじめの成績と、一人ひとりの子に対する自分の見通し（この先どれくらい伸びそうか）を並べ、成績が同じくらいなのに見通しが違う子がいないか見直す。見直しで点が上がることを示した研究ではない。ほめと指摘を、次の手がかりを添えて、どの子にも同じように返せているかも記録できる。
 
 ## 関連するWikiページ
+- [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]]
 
 - [[文献/先生の期待の効き目が、先生の信念によってどれだけ違うかを、三つの研究の流れから確かめる（RubieDaviesとHattie2024）]] — 期待の総説。学級全体への期待の高低を比べた
 - [[文献/先生が自分の授業の録画を見てコーチと話すと、生徒のテストは上がるかを、先生をくじで分けて確かめる（Allenほか2011・2015）]] — 先生の側を変える実験（期待を直接変えた研究ではない）

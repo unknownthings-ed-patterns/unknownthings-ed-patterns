@@ -126,3 +126,7 @@ arXiv の第2版（2025年3月8日、全38頁）を、利用者がブラウザ�
 
 - Lehmann, M., Cornelius, P. B., & Sting, F. J. (2024). AI meets the classroom: When do large language models harm learning? arXiv:2409.09047（第2版、2025年3月）. https://arxiv.org/abs/2409.09047 — 2026-11-22 に本文・表・付録を読んだ
 - 事前登録：https://aspredicted.org/2LM_DP3 、https://aspredicted.org/SXV_DLL （本 Wiki は見ていない）
+
+## 関連するWikiページ
+
+- [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]]

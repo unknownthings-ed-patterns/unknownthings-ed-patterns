@@ -5,7 +5,7 @@ year: 1988
 tags: [文献, 算数, 教師論, 形成的評価, 授業設計]
 literature_status: integrated
 ingested: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-10
 source: "Carpenter, T. P., Fennema, E., Peterson, P. L., Chiang, C.-P., & Loef, M. (1988, April). Using knowledge of children's mathematics thinking in classroom teaching: An experimental study [Conference paper]. American Educational Research Association Annual Meeting. ERIC ED292683."
 source_check: 原典照合
 ---
@@ -37,6 +37,16 @@ Carpenter, T. P., Fennema, E., Peterson, P. L., Chiang, C.-P., & Loef, M. (1988,
 ## 根拠の範囲と注意
 
 参加教師は志願者で、対象は初期の加減算である。割付は学校単位、報告された分析単位は教師・学級である（pp. 15, 30）。研修時間はCGI群が約80時間、対照群が4時間と異なり、知識の内容だけの効果を切り離した比較ではない。表9の複雑な文章題の検定は片側検定である。教師が方略を予測する正確さと、正答できるかを予測する正確さでは結果が異なる。「説明や練習をなくすほどよい」「全教科や特別支援で同じ効果が出る」とは結論しない。以下はWiki側の適用案である。
+
+## 段について（第6弾）
+
+『教育研究の中の堪能者を読む６』（以下、第6弾）の段では、この研究の主な比べ（CG1〜CG3）を**強**に置く。**強**は、くじで分けた実験の中で比べた研究に付ける作りの印で、効果が大きいという意味でも、結果がどの教室でも起こるという意味でもない。次の三つの断りは強の中で読む。
+
+- くじで分けたのは学校の単位（教師は学校ごとに割り付けられた。p. 15）で、分析は学級・教師の単位（p. 30）である。原稿の分析の説明は、学校のまとまりを分析に入れたとは書いていない（原稿の本文を grep で確かめた範囲）。全米数学諮問委員会の部会の報告（2008b）の表も、この研究の行に「クラスターの補正なし（no adjust for clustering）」と書き、複雑な加減算の文章題（g = 0.42）を「正だが有意でない（Positive, not significant）」と読んでいる。この原稿の表9の片側検定の読みとは違う。
+- 複雑な文章題の差は片側検定による（表9の注）。
+- CGI群の研修は約80時間、対照群は4時間で、中身も支えも違う比べである。
+
+簡単な文章題の事前成績との交互作用（CG4）は仮説、部会の報告が計算し直した値（NT2）は中とする、というのが第6弾の付け方である。
 
 ## 教育実践への示唆（Wiki側の適用案）
 

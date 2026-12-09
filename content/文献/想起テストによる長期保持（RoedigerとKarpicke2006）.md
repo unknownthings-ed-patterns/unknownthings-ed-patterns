@@ -6,7 +6,7 @@ year: 2006
 tags: [文献, 学習科学, テスト効果, 記憶, メタ認知]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-10-14
+updated: 2026-12-10
 source: "Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x"
 source_check: 原典照合
 ---
@@ -25,7 +25,7 @@ Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking m
 
 ## 要約
 
-- 二つの実験で、18〜24歳の大学生が科学的な説明文を読み、再読する場合と、本文を見ずに自由再生する場合を比較した（pp. 249–252）。
+- 二つの実験で、18〜24歳の大学生が科学的な説明文を読み、再読する場合と、本文を見ずに自由再生する場合を比較した（pp. 249–252）。材料は、英語を外国語とする人の試験（TOEFL）の受験用の本の読解の部から選んだ二つの説明文（「太陽」と「ラッコ」、256語と275語）である（実験1・p. 250）。
 - 実験1は120人。5分後は再読群が優位だったが、2日後・1週間後には想起テストをした群が優位になった（pp. 250–251）。
 - 実験2は180人。SSSS・SSST・STTTの三条件であり、TTTT条件はない。Sは学習、Tは想起テストを意味する（p. 251）。
 - 実験2の5分後の平均再生率はSSSS 83%、SSST 78%、STTT 71%。1週間後には40%、56%、61%となった（p. 252）。

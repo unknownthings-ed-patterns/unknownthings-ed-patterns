@@ -4,7 +4,7 @@ status: complete
 tags: [パタン, 算数, 数学, 設計, Thin-Slicing, 変異理論, BTC, 問題設計, カリキュラム]
 source: "Liljedahl, P. & Giroux, M.（2024）Mathematics Tasks for the Thinking Classroom, Grades K-5. Corwin. / Marton, F. & Tsui, A. B. M.（2004）Classroom Discourse and the Space of Learning. Erlbaum."
 related: []
-updated: 2026-11-14
+updated: 2026-12-23
 ---
 
 # Thin-Slicing設計（薄切り問題の作り方）
@@ -257,9 +257,9 @@ Liljedahl, P., & Giroux, M.（2024）. *Mathematics Tasks for the Thinking Class
 
 Marton, F., & Tsui, A. B. M.（2004）. *Classroom Discourse and the Space of Learning*. Lawrence Erlbaum Associates.
 
-> "Students need to experience variation in order to notice the invariant. Without variation, there is no discernment, and without discernment, there is no learning." — Marton & Tsui（2004）
+> "Variation theory tells us that we notice things that are varying, set against a backdrop of things that are invariant." — Liljedahl & Giroux（2024）（Marton & Tsui, 2004 を引いての説明）
 
-> "Thin-slicing is the practice of giving students a series of questions that vary one element at a time, allowing the mathematical structure to emerge through the variation." — Liljedahl & Giroux（2024）
+> "we can build a sequence of tasks that get incrementally more challenging as the ability of the students increases. This is called thin-slicing" — Liljedahl & Giroux（2024）
 
 ## 根拠の確かめ（自動生成）
 

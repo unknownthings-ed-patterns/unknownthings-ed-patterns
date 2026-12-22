@@ -4,7 +4,7 @@ status: complete
 tags: [パタン, 算数, 数学, シンキング・タスク, BTC, Launch, 導入, 問題解決]
 source: "Liljedahl, P. & Giroux, M.（2024）Mathematics Tasks for the Thinking Classroom, Grades K-5. Corwin."
 related: [算数シンキング・タスク, 数学ワークショップ, 簡明の原則（端的に具体的に出す）, 空白禁止の原則]
-updated: 2026-11-14
+updated: 2026-12-23
 ---
 
 # Launch Script（タスクの渡し方）
@@ -223,7 +223,7 @@ Liljedahl, P., & Giroux, M.（2024）. *Mathematics Tasks for the Thinking Class
 
 Liljedahl, P.（2021）. *Building Thinking Classrooms in Mathematics*. Corwin.
 
-> "The launch of the task is the most critical moment. Say too much and students stop thinking. Say too little and they can't get started."
+> "We need to avoid being curling teachers. And one of the best ways to do that is to not say too much before getting the students up to their VNPSs working in their random groups."
 > — Liljedahl & Giroux（2024）
 
 ## 根拠の確かめ（自動生成）

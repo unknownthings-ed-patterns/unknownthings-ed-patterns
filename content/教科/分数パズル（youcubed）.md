@@ -3,7 +3,7 @@ type: practice
 subject: 算数
 class: 両方
 tags: [算数, LFHC, Jo Boaler, youcubed, 分数, 面積, パズル, アンカー課題]
-updated: 2026-05-16
+updated: 2026-12-23
 source: コピー ～ Fraction Puzzles.pdf（youcubed.org）
 ---
 
@@ -99,7 +99,7 @@ source: コピー ～ Fraction Puzzles.pdf（youcubed.org）
 ### フェーズ5｜発展（Extension）
 
 > 「**ペアで新しい分数パズルを作ろう。答えも一緒に作ること。**  
-> 別のペアと交換して解き合おう。**」
+> 別のペアと交換して解き合おう。」
 
 ---
 
@@ -182,7 +182,7 @@ source: コピー ～ Fraction Puzzles.pdf（youcubed.org）
 
 > 「**大きな正方形を1本の直線で2つの小さな長方形に分けよう。**  
 > 一方の長方形は **¼（4分の1）が色塗り**、  
-> もう一方は **⅓（3分の1）が色塗り** になるように。私は何者？**」
+> もう一方は **⅓（3分の1）が色塗り** になるように。私は何者？」
 
 | Low Floor | → | High Ceiling |
 |-----------|---|--------------|

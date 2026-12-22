@@ -4,7 +4,7 @@ status: complete
 tags: [パタン, 国語, 読書指導, 読み聞かせ, 語彙, 背景知識, 就学前, K-2, 対話]
 source: "Arnold, D. S., & Whitehurst, G. J.（1994）Accelerating Language Development through Picture Book Reading. / Willingham, D. T.（2015）Raising Kids Who Read. Jossey-Bass."
 related: []
-updated: 2026-11-14
+updated: 2026-12-23
 ---
 
 # 対話的読み聞かせ（PEER法）
@@ -130,8 +130,8 @@ Dickinson, Golinkoff & Hirsh-Pasek（2010）：就学前の読み聞かせ（PEE
 - 1〜2歳の乳幼児には PEER 法の全ステップは難しい——P（問いかける）だけでも十分
 
 ## 関連パタン
-- [[教科/国語]]
-- [[実践/読み語りの実践]]
+- [[教科/国語]] — 国語の読み聞かせで、心情を話し合う場につながる
+- [[実践/読み語りの実践]] — 大人が読む実践に、子どもが話す手順を足せる
 - [[文献/低学年の読みの基礎技能を研究から組み立てる（Foormanほか2016）]] — 読み聞かせの会話で、問いと答えをつなげて言い直す（根拠は minimal）
 - [[文献/7〜11歳の読み書きの指導を研究から整える（英国EEF2021）]] — PEER と CROWD を7〜11歳にも
 

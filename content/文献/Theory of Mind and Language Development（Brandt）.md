@@ -6,7 +6,7 @@ year: 2026
 tags: [文献, 心の理論, 言語発達, 発達心理学, 社会的認知, 教育]
 literature_status: integrated
 ingested: 2026-06-19
-updated: 2026-11-13
+updated: 2026-12-23
 source_check: 記録なし
 ---
 
@@ -37,7 +37,7 @@ Brandt, S. (2026). *Theory of Mind and Language Development*. Cambridge Universi
 
 ## 概要
 
-「心の理論（Theory of Mind; ToM）」とは、他者が自分とは異なる信念・知識・欲求・感情を持ちうることを理解する認知能力。偽信念課題（"Where will Maxi look for the chocolate?"）でテストされる。ToMは4歳ごろに通過するが、言語発達との深い相互依存関係がある。
+「心の理論（Theory of Mind; ToM）」とは、他者が自分とは異なる信念・知識・欲求・感情を持ちうることを理解する認知能力。偽信念課題（"Where will Maxi look for his chocolate?"）でテストされる。ToMは4歳ごろに通過するが、言語発達との深い相互依存関係がある。
 
 本書は三つの研究群（英語・英語×中国語・英語×トルコ語）を通じて、言語がToMをどう支えるかの実証的かつ理論的な整理を行う。
 
@@ -61,12 +61,12 @@ Brandt, S. (2026). *Theory of Mind and Language Development*. Cambridge Universi
 心の状態動詞（think/know/believe）の意味習得がToMを支える。日本語・中国語の非事実動詞（「でたらめに思う」 *yiwei*）は補文が偽であることを語彙的に示す→ToM発達において補文節統語より語彙意味論が優位。
 
 ### 2.3 統語ベースのモデル
-補文節構文は偽埋め込み命題を真の文脈下に表現できる唯一の統語構造（"She thinks [the chocolate is in the cupboard]" — 埋め込み命題が偽でも文全体が真）。英語・ドイツ語圏では統語習得がToMの最強予測因子。
+補文節構文は偽埋め込み命題を真の文脈下に表現できる唯一の統語構造（"Maxi thinks that [the chocolate is still in the cupboard]" — 埋め込み命題が偽でも文全体が真）。英語・ドイツ語圏では統語習得がToMの最強予測因子。
 
 ## 教育実践への示唆
 
-1. **メンタル・ステート・トークを教室に意図的に持ち込む** — "think / know / wonder / believe / hope" を教師自身が使い、絵本・物語のキャラクターの心を言語化する（"What does she THINK is in the box?"）→ [[パタン/心の状態言語の意図的使用（メンタル・ステート・トーク）]]
-2. **補文節型質問を意識する** — "He THINKS that... but what do WE know?" という構造の問いが最も明示的にToMを要求する
+1. **メンタル・ステート・トークを教室に意図的に持ち込む** — "think / know / wonder / believe / hope" を教師自身が使い、絵本・物語のキャラクターの心を言語化する（声かけの例：「この子は、箱に何が入っていると思っている？」）→ [[パタン/心の状態言語の意図的使用（メンタル・ステート・トーク）]]
+2. **補文節型質問を意識する** — 「この子は〜と思っている。でも、わたしたちが知っていることは？」という構造の問い（声かけの例）が最も明示的にToMを要求する
 3. **低SES家庭の子ほど教室での言語介入が重要** — 家庭での心の状態言語に格差がある（Baker et al., 2021）。教室が補完的役割を担える
 4. **対話的読み聞かせとの相乗効果** — PEER法の"Wh-questions"や"Distancing"プロンプトは自然に心の状態言語を引き出す文脈になる → [[パタン/対話的読み聞かせ（PEER法）]]
 5. **ToMはアカデミックにも影響する** — ToMが高い子は友人関係が良く（Fink et al., 2014）、読解力・科学的推論も高い（Lecce & Devine, 2022）
@@ -123,4 +123,4 @@ Brandt, S. (2026). *Theory of Mind and Language Development*. Cambridge Universi
 
 Brandt, S. (2026). *Theory of Mind and Language Development*. Cambridge University Press. DOI: 10.1017/9781009496292
 
-> "There are different linguistic tools that enable children to represent and acquire Theory of Mind, and the availability and choice of these linguistic tools differ across languages and cultures." （本書 Abstract）
+> "There are different linguistic tools that enable children to represent and acquire Theory of Mind, and that the availability and choice of these linguistic tools differ across languages and cultures." （本書 Abstract）

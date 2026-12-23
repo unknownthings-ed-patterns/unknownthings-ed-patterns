@@ -5,7 +5,7 @@ source: "Henkel, O., Horne-Robinson, H., Kozhakhmetova, N., & Lee, A. (2024). Ef
 author: "Owen Henkel, Hannah Horne-Robinson, Nessie Kozhakhmetova, Amanda Lee"
 year: 2024
 ingested: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-23
 source_check: 原典照合
 ---
 
@@ -19,7 +19,7 @@ source_check: 原典照合
 
 arXiv の第2版（2024年5月、全10頁）を、利用者がブラウザで保存したものを読んだ。vault の raw/教育研究原典2026年11月/ に保存。本文・表1・参考文献をすべて読んだ。図1（Rori とのやりとりの画面）は説明文だけを読み、本文から案内される動画は見ていない。以下の頁は PDF の頁番号。
 
-版について：arXiv の第1版（2024年2月）は題名が「Evidence on the Impact of an AI-Tutor on Math Achievement in Ghana」で、対象を約1,000人、効果量を 0.37 とする紹介が、検索で見つかった目録や要旨にある。本 Wiki は第1版を読んでいない（この食い違いは検索結果からの孫引き）。同じ研究は、国際会議 AIED 2024 の短い論文として Springer の論文集（CCIS、pp. 373–381）にも載っているが、その版も読んでいない。De Simone ほか 2025 が引いているのはこの会議版で、効果量 0.36 としている。読んだ第2版は「予備的な評価」と名のる短い論文で、事前登録や詳しい分析の付録はない。
+版について：arXiv の第1版（2024年2月）は題名が「Effective and Scalable Math Support: Evidence on the Impact of an AI-Tutor on Math Achievement in Ghana」で、対象を約1,000人、効果量を 0.37 とする紹介が、検索で見つかった目録や要旨にある。本 Wiki は第1版を読んでいない（この食い違いは検索結果からの孫引き）。同じ研究は、国際会議 AIED 2024 の短い論文として Springer の論文集（CCIS、pp. 373–381）にも載っているが、その版も読んでいない。De Simone ほか 2025 が引いているのはこの会議版で、効果量 0.36 としている。読んだ第2版は「予備的な評価」と名のる短い論文で、事前登録や詳しい分析の付録はない。
 
 ## 要約
 

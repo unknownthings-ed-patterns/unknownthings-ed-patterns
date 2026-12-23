@@ -6,7 +6,7 @@ year: 2026
 tags: [文献, AI, AIリテラシー, 外国語教育, 教師教育, 国語]
 literature_status: integrated
 ingested: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-23
 source_check: 記録なし
 ---
 
@@ -115,6 +115,6 @@ Son（2024b）の5観点に対応する実践活動：
 
 Son, J.-B., & Philpott, A. (2026). *AI-Powered Language Teaching*. Cambridge University Press. (Cambridge Elements: Technology in Second Language Education). DOI: 10.1017/9781009650809
 
-> "AI literacy is the ability to use AI technologies creatively, critically, effectively, efficiently, and ethically in an AI world."（Son, 2024b; 本書 p.22）
+> AI literacy："the ability to use AI technologies creatively, critically, effectively, efficiently, and ethically in an AI world."（Son, 2024b; 本書 p.22）
 
 > "AI cannot replace human dimensions and connections provided by human teachers. Rather than being seen as a replacement, AI can be regarded as a tool that can assist teachers and enhance their roles when integrated thoughtfully and responsibly."（本書 p.45）

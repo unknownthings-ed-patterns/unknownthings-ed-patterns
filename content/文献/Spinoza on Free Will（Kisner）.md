@@ -38,13 +38,11 @@ source_check: 記録なし
 
 > "A thing is said to be free if it exists solely by the necessity of its own nature and is determined to action by itself alone." (1DEF7)
 
-> "Conatus, which is the striving of a thing to persist and increase its power, is the very essence of a finite thing." (3p7 趣意)
+> "Spinoza argues that conatus is the essence of all finite things in nature (3p7)." (Kisner, p.32)
 
-> "Man does not act from free decision of the will; on the contrary, his desire and his volition are nothing other than what he is by nature determined to desire and to will." (Kisner, p.25 趣意)
+> "Because blame diminishes our power, Spinoza regards it as contrary to achieving our highest good (4p52s)." (Kisner, pp.62–63)
 
-> "Spinoza suggests that when we hate and punish people who have wronged us, we are acting in a way that decreases our power, and so we have good self-interested reasons to avoid these practices." (p.68 趣意)
-
-> "Generosity [as a virtue] is the desire to help others from reason alone." (4p73 趣意)
+> "the desire by which each one endeavors to help other human beings by the dictate of reason alone and to unite them in friendship with oneself"（寛大さの定義。3p59s、Kisner, p.63）
 
 ## 教育実践への示唆
 

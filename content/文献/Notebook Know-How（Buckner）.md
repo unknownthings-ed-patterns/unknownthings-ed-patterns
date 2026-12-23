@@ -7,7 +7,7 @@ tags: [文献, ライティング・ワークショップ, ライターズノー
 literature_status: integrated
 ingested: 2026-05-14
 reintegrated: 2026-05-31
-updated: 2026-11-07
+updated: 2026-12-23
 source_check: 原典照合
 ---
 
@@ -356,7 +356,7 @@ Joanne Hindley *In the Company of Children*（1996）から採用。
 
 > 「Don't be afraid to live like a writer. Writers explore. There are two whole universes for you to explore—the one on the inside, and the physical one on the outside.」—Ralph Fletcher, *Breathing In, Breathing Out*（1996b, p.6）
 
-> 「Because my friend is a seamstress, she goes to the mall differently than the rest of us...she wants to know how what she sees was made.」—Katie Wood Ray（1996, p.13）
+> 「Because my friend is a seamstress, she goes to the mall ... differently than the rest of us who aren't seamstresses. ... She wants to know how what she sees was made」—Katie Wood Ray（1996, p.13）
 
 > 「I hadn't noticed that before ... let's try it in our notebooks.」—Buckner（作家のスタイルを調べる授業で、生徒と一緒に気づく教師の言葉として。Ch.4 Strategy 4-7 の末尾）
 

@@ -6,7 +6,7 @@ year: 2026
 tags: [文献, 言語, 権力, 差別, 批判的言語学, 社会正義, 教育]
 literature_status: integrated
 ingested: 2026-06-19
-updated: 2026-06-19
+updated: 2026-12-23
 source_check: 記録なし
 ---
 
@@ -106,6 +106,5 @@ Pentón Herrera, L. J. (2026). *Language Weaponization*. Cambridge University Pr
 
 Pentón Herrera, L. J. (2026). *Language Weaponization*. Cambridge University Press. DOI: 10.1017/9781009789318
 
-> "Language weaponization is the gradual, political process in which dominant groups use words, discourse, and language in any form to inflict harm on minoritized groups." （本書 p.3）
+> "I understand and define language weaponization as the gradual, political process in which dominant groups use words, discourse, and language in any form to inflict harm on minoritized groups." （本書 p.3）
 
-> "Language can be used as a weapon to inflict harm, but it can also be used as a force for peace, healing, goodness, and wellbeing." （本書 p.32）

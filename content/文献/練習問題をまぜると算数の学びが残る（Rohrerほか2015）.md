@@ -4,7 +4,7 @@ author: "Doug Rohrer, Robert F. Dedrick, Sandra Stershic"
 year: 2015
 tags: [文献, 算数, 練習, インターリービング, 間隔学習, 教室実験]
 ingested: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-23
 source: "Rohrer, D., Dedrick, R. F., & Stershic, S. (2015). Interleaved practice improves mathematics learning. Journal of Educational Psychology, 107(3), 900–908. https://doi.org/10.1037/edu0000001"
 source_check: 原典照合
 ---
@@ -75,7 +75,7 @@ source_check: 原典照合
 ## 原典で確かめたこと（wiki との照合）
 
 1. **[[パタン/インターリービング]]** は、この研究の前の大学生の実験（Rohrer & Taylor 2007）を引いていた。本研究は、それを教室で3か月かけて確かめたもので、効果は実験室（d = 1.34 など）より小さいが、30日後で d = 0.79 だった（p. 7）。同パタンの「初期学習はブロックで、理解が安定したら混ぜる」は、著者の「習った直後は少しまとめてよい」と一致する
-2. 同パタンの出典欄の英文 "Interleaving is harder, it feels less productive, …" は、出典が記されておらず、本研究の本文にもない（2026-10-31 時点で出典未確認）
+2. 同パタンの出典欄の英文 "Interleaving is harder, it feels less productive, …" は、出典が記されておらず、本研究の本文にもない（2026-10-31 時点で出典未確認。2026-12-23 に同パタンから外した）
 3. **[[文献/人の学び方の研究を授業の設計につなぐ（全米研究評議会2000）]]** が「章の順に並んだ練習では、いつ使うかを学べない」（p. 43）と書いたことを、算数の教室で直接確かめた研究にあたる
 4. **[[文献/Making Things Hard on Yourself, But in a Good Way（Bjork & Bjork, 2011）]]** は、交互にまぜると練習中の伸びは遅く見える「望ましい困難」の例を挙げる。本研究では、練習中の正答率はほぼ同じだった（81%と84%）。ただし宿題は家で解き、答え合わせで直してから提出したので、練習中の出来を正確に測ったものではないと著者は書く（p. 5）
 

@@ -2,7 +2,7 @@
 type: concept
 tags: [概念, AI, AIリテラシー, デジタルリテラシー, 国語, 情報活用]
 source: "Son (2024b), Son & Philpott (2026), Ng et al. (2021)"
-updated: 2026-06-26
+updated: 2026-12-23
 ---
 
 # AIリテラシー（創造的・批判的・効果的・効率的・倫理的）
@@ -53,7 +53,7 @@ Ng, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). Conceptualiz
 
 Kukulska-Hulme, A., et al. (2020). *Innovating Pedagogy 2020*. The Open University.
 
-> "AI literacy is the ability to use AI technologies creatively, critically, effectively, efficiently, and ethically in an AI world."（Son, 2024b; 本書 p.22 に引用）
+> AI literacy："the ability to use AI technologies creatively, critically, effectively, efficiently, and ethically in an AI world."（Son, 2024b; 本書 p.22 に引用）
 
 ## 根拠の確かめ（自動生成）
 

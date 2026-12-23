@@ -5,7 +5,7 @@ author: "Stephanie Harvey & Anne Goudvis"
 year: 2007
 tags: [文献, 国語, 読書指導, 読解ストラテジー, リーディング・ワークショップ]
 ingested: 2026-05-09
-updated: 2026-11-07
+updated: 2026-12-23
 source_check: 原典照合
 ---
 
@@ -44,7 +44,7 @@ source_check: 原典照合
 
 > "Strategy instruction is not about teaching strategies for strategies' sake... It is about teaching kids to use strategies purposefully to read any text for any reason."
 
-> "Background Knowledge + Text Clues = Inference. It is a formula of sorts for inferring."
+> "We can teach our students a formula of sorts for inferring: Background Knowledge plus Text Clues equals an Inference, or BK+TC=I."
 
 > "To make synthesizing understandable for our kids, we talk with them about how reading changes and adds to thinking."
 

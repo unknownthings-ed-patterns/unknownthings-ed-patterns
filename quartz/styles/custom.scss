@@ -1,3 +1,23 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// 長いパタンページの、文献による裏づけの折りたたみ（plugins/transformers/fold.ts）
+details.evidence-fold {
+  margin: 1rem 0;
+  padding: 0 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 5px;
+
+  & > summary {
+    margin: 0 -1rem;
+    padding: 0.6rem 1rem;
+    color: var(--secondary);
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &[open] > summary {
+    border-bottom: 1px solid var(--lightgray);
+  }
+}

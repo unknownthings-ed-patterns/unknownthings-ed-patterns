@@ -33,6 +33,8 @@ async function mouseEnterHandler(
       const targetAnchor = `#popover-internal-${hash.slice(1)}`
       const heading = popoverInner.querySelector(targetAnchor) as HTMLElement | null
       if (heading) {
+        const fold = heading.closest<HTMLDetailsElement>("details.evidence-fold")
+        if (fold) fold.open = true
         // leave ~12px of buffer when scrolling to a heading
         popoverInner.scroll({ top: heading.offsetTop - 12, behavior: "instant" })
       }

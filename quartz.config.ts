@@ -71,6 +71,7 @@ const config: QuartzConfig = {
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.CjkFriendlyEmphasis(),
       Plugin.TableOfContents(),
+      Plugin.FoldEvidence(),
       Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),

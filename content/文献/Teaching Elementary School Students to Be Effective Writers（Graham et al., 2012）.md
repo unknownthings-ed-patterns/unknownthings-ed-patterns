@@ -7,7 +7,7 @@ tags: [文献, 作文, ライティング・ワークショップ, 書くこと�
 literature_status: integrated
 ingested: 2026-10-11
 source: "Graham, S., Bollinger, A., Booth Olson, C., D'Aoust, C., MacArthur, C., McCutchen, D., & Olinghouse, N.（2012）Teaching elementary school students to be effective writers: A practice guide（NCEE 2012-4058）. Institute of Education Sciences, U.S. Department of Education."
-updated: 2026-11-06
+updated: 2026-12-23
 source_check: 一部照合
 ---
 
@@ -98,7 +98,7 @@ Graham, S., Bollinger, A., Booth Olson, C., D'Aoust, C., MacArthur, C., McCutche
 ### 4. 関わり合う書き手の共同体をつくる（minimal）
 
 - 内容：①**教師も書き手として書き、自分の文章を共有する** ②書く題材を子どもが選べるようにする ③書き手として協力する ④書く過程を通してフィードバックを与え合う ⑤作品を出版し、共同体を教室の外へ広げる
-- 根拠：5つの研究。4つは作文の質と量に正の効果、1つは負の効果と正の効果の両方、1つは効果なし。多くの研究が他の要素（物語の構造の指導など）と組み合わせていたので、共同体の要素の効果を切り分けられない（p. 34–35）
+- 根拠：群を比べた5つの研究。4つは作文の質と量に正の効果、1つは正の効果（直後）と負の効果（4週間後）の両方。ほかに、補いの単一事例研究が1つあり、効果なし（注106〜108）。多くの研究が他の要素（物語の構造の指導など）と組み合わせていたので、共同体の要素の効果を切り分けられない（p. 34–35）
 - 例として「作家の椅子」と「今日のスター（Star of the Day）」が挙がる（p. 37–38）
 
 ---

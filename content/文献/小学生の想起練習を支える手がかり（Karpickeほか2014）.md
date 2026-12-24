@@ -6,7 +6,7 @@ year: 2014
 tags: [文献, 学習科学, 想起練習, 足場がけ, 記憶]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-10-14
+updated: 2026-12-24
 source: "Karpicke, J. D., Blunt, J. R., Smith, M. A., & Karpicke, S. S. (2014). Retrieval-based learning: The need for guided retrieval in elementary school children. Journal of Applied Research in Memory and Cognition, 3(3), 198–206. https://doi.org/10.1016/j.jarmac.2014.07.008"
 source_check: 原典照合
 ---
@@ -80,6 +80,7 @@ Karpicke, J. D., Blunt, J. R., Smith, M. A., & Karpicke, S. S. (2014). Retrieval
 - [[文献/想起テストによる長期保持（RoedigerとKarpicke2006）]] — 大学生の長期保持実験を、小学生の想起支援の実験と区別して読む。
 - [[パタン/熟慮的練習]] — 子どもの想起練習
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]] — 研究の中の堪能者を読む（だれに・どんな条件で効いたかの収集表）
+- [[文献/思い出す練習は、教室でも学びを伸ばすかを、50の実験から確かめる（Agarwalほか2021）]] — 教室での50の実験を集めた総説
 
 ## この文献から生まれたパタン
 

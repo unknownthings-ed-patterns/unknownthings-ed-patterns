@@ -6,7 +6,7 @@ year: 2006
 tags: [文献, 学習科学, テスト効果, 記憶, メタ認知]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-12-10
+updated: 2026-12-24
 source: "Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x"
 source_check: 原典照合
 ---
@@ -86,6 +86,7 @@ Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking m
 - [[パタン/熟慮的練習]] — 直後と後日の逆転
 - [[パタン/自己調整]] — 学習の自己判断
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]] — 研究の中の堪能者を読む（だれに・どんな条件で効いたかの収集表）
+- [[文献/思い出す練習は、教室でも学びを伸ばすかを、50の実験から確かめる（Agarwalほか2021）]] — 教室での50の実験を集めた総説
 
 ## この文献から生まれたパタン
 

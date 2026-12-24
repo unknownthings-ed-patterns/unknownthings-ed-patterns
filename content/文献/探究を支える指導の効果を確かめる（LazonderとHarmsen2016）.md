@@ -5,7 +5,7 @@ year: 2016
 tags: [文献, 探究, 足場かけ, 授業設計]
 literature_status: integrated
 ingested: 2026-10-15
-updated: 2026-10-15
+updated: 2026-12-24
 source: "Lazonder, A. W., & Harmsen, R. (2016). Meta-analysis of inquiry-based learning: Effects of guidance. Review of Educational Research, 86(3), 681–718. https://doi.org/10.3102/0034654315627366"
 source_check: 一部照合
 ---
@@ -50,6 +50,7 @@ Lazonder, A. W., & Harmsen, R. (2016). Meta-analysis of inquiry-based learning: 
 - [[パタン/作業例の提示]] — 支援の具体性と学習成果の関係を慎重に読む。
 - [[パタン/専門家のやり方と初学者の学び方を分ける（研究の方法は学びの方法ではない）]] — 論争の立場に加え、支援内容と測定する成果を照合する。
 - [[パタン/熟慮的インストラクション]] — 探究への支援
+- [[文献/遊びの中で大人が導くと、幼い子の学びは伸びるかを、39の研究から確かめる（Skeneほか2022）]] — このメタ分析を引き、遊びの中の導きの効果を調べた総説
 
 ## 展開したい問い
 

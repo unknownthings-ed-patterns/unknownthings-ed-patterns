@@ -4,7 +4,7 @@ author: "Vivian Gussin Paley（聞き手：American Journal of Play）"
 year: 2009
 tags: [文献, ごっこ遊び, 遊び, 物語, 幼児教育, 実践ジャーナル, ヴィヴィアン・ペイリー, 実践記録]
 ingested: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-24
 source: "Paley, V. G. (2009). The importance of fantasy, fairness, and friendship in children's play: An interview with Vivian Gussin Paley. American Journal of Play, 2(2), 121–138."
 source_check: 原典照合
 ---
@@ -95,6 +95,7 @@ Paley, V. G. (2009). The importance of fantasy, fairness, and friendship in chil
 - [[パタン/心理的安全性（コンフォートゾーン）]] — 「遊べないと言ってはいけない」。教室をどの子にも受け入れられる家にする
 - [[パタン/想像力（感情）を触発する]] — 物語の力は権威の力に勝る。役の気持ちに重ねて人の痛みに気づく
 - [[文献/先生の感情は子どもにどう届き、子どもからどう返ってくるかを、研究を見渡して整理する（Frenzelほか2021）]] — 先生と子どものあいだの往復を、量的研究の側から見たもの
+- [[文献/遊びの中で大人が導くと、幼い子の学びは伸びるかを、39の研究から確かめる（Skeneほか2022）]] — 遊びに大人が加わることの効果を、量的研究の側から見たもの
 
 ## 展開したい問い
 

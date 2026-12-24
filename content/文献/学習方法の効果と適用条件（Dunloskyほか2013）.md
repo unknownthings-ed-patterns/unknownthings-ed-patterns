@@ -5,7 +5,7 @@ year: 2013
 tags: [文献, 学習科学, 想起練習, 分散学習, 交互練習, 自己説明, 精緻化の質問, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-11-05
+updated: 2026-12-24
 source: "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. Psychological Science in the Public Interest, 14(1), 4–58. https://doi.org/10.1177/1529100612453266"
 source_check: 原典照合
 ---
@@ -132,6 +132,7 @@ Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2
 - [[パタン/熟慮的練習]] — 学習方法の評価
 - [[パタン/自己調整]] — 学習方法の選択
 - [[文献/Organizing Instruction and Study to Improve Student Learning（Pashler et al., 2007）]] — 著者が併読を勧める、同じ時期の米国教育科学研究所の実践の手引き（注1）
+- [[文献/思い出す練習は、教室でも学びを伸ばすかを、50の実験から確かめる（Agarwalほか2021）]] — 想起の練習を、教室の実験だけにしぼって集めた総説
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]] — 精緻化の質問・自己説明／交互練習
 - [[文献/学んだことを自分で作り変える八つの学び方は、だれに・どんな条件で効くかを整理する（FiorellaとMayer2016）]] — 同じ時期の学習方略の総説。要約と頭に思い描く方法の評価が違う（選んだ研究と測った結果の違い）
 

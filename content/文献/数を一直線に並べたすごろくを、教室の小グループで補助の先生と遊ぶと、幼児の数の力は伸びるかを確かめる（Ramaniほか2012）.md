@@ -5,7 +5,7 @@ year: 2012
 tags: [文献, ゲーム, すごろく, 数直線, 幼児, 小グループ, 補助の先生, 無作為化比較, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-24
 source: "Ramani, G. B., Siegler, R. S., & Hitti, A. (2012). Taking it to the classroom: Number board games as a small group learning activity. Journal of Educational Psychology, 104(3), 661–672."
 source_check: 原典照合
 ---
@@ -85,6 +85,7 @@ Ramani, G. B., Siegler, R. S., & Hitti, A. (2012). Taking it to the classroom: N
 - [[文献/算数の具体物は、どう使えば効くのかを、認知科学の四つの原則とモンテッソーリ教育の教具から考える（Laskiほか2015）]] — 一直線のすごろくを「見てすぐ分かる表し方」の例として引く
 - [[文献/学ぶ内容をゲームの中心の動きに組み込むと、子どもはよく学び、長く遊ぶかを、割り算のゲームで確かめる（HabgoodとAinsworth2011）]] — 学ぶ内容をゲームの中心に組み込む（数を言いながら進むこと自体が遊びの中心）
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]] — 数を一直線に並べたすごろく
+- [[文献/遊びの中で大人が導くと、幼い子の学びは伸びるかを、39の研究から確かめる（Skeneほか2022）]] — 大人が導く遊びの総説。算数で効果が見えやすい
 
 ## 展開したい問い
 

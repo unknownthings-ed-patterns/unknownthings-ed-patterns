@@ -5,7 +5,7 @@ year: 2009
 tags: [文献, 協同学習, 授業設計, 対話]
 literature_status: integrated
 ingested: 2026-10-15
-updated: 2026-10-15
+updated: 2026-12-24
 source: "Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. Educational Researcher, 38(5), 365–379. https://doi.org/10.3102/0013189X09339057"
 source_check: 一部照合
 ---
@@ -50,6 +50,7 @@ Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story
 - [[パタン/省察]] — 集団で行った具体的行為を、次の協力の改善へつなぐ。
 - [[パタン/リテラチャー・サークル]] — 役割の実施と、一人ひとりの学びの確認を分ける。
 - [[パタン/ソーシャル]] — ソーシャルの条件
+- [[文献/算数への不安は、どんな手立てで減るかを、34の研究から整理する（Baltほか2022）]] — 協同学習で算数への不安が減った、小さな研究を二つ含む
 
 ## 展開したい問い
 

@@ -5,7 +5,7 @@ year: 2015
 tags: [文献, 具体物, 算数, 幼児教育, モンテッソーリ, 具体から抽象へ, 認知科学, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-24
 source: "Laski, E. V., Jor'dan, J. R., Daoust, C., & Murray, A. K. (2015). What makes mathematics manipulatives effective? Lessons from cognitive science and Montessori education. SAGE Open, 5(2), 1–8."
 source_check: 原典照合
 ---
@@ -86,6 +86,7 @@ Laski, E. V., Jor'dan, J. R., Daoust, C., & Murray, A. K. (2015). What makes mat
 - [[文献/数学の授業で類推を使うとき、教師がどんな支えを添えているかを、米国・香港・日本の授業ビデオで比べる（Richlandほか2007）]] — 二つの表し方を並べて結ぶ教師の支え
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]] — 算数の具体物を効かせる四つの原則
 - [[文献/数を一直線に並べたすごろくを、教室の小グループで補助の先生と遊ぶと、幼児の数の力は伸びるかを確かめる（Ramaniほか2012）]] — 一直線のすごろくを、教室の小グループで補助の先生が使った研究
+- [[文献/知的障害のある小学生に算数をどう教えるかを、20の研究から整理する（SchnepelとAunio2022）]] — 知的障害のある子の算数の指導で、具体物が使われた研究のまとめ
 
 ## 展開したい問い
 

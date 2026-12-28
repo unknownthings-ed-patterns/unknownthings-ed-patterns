@@ -6,7 +6,7 @@ year: 2008
 tags: [文献, 学習科学, 個別化, マルチモダール, 認知心理学]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-11-21
+updated: 2026-12-28
 source: "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105–119. https://doi.org/10.1111/j.1539-6053.2009.01038.x"
 source_check: 原典照合
 ---
@@ -64,6 +64,7 @@ Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Conc
 以上は本論文を踏まえた授業への適用案であり、本論文が日本の小学校で検証した手順ではない。
 
 ## 関連するWikiページ
+- [[文献/次の学習指導要領の方向を示した答申を、教育パタンとのつながりから読む（中央教育審議会2026）]] — 資料編の「学習スタイルに応じて選択できる」教材という言い方（資料編 p. 50）を、適合仮説と分けて読む
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]]
 
 - [[パタン/個別化]] — 既習知識や支援の必要への対応と、型への適合を区別する。

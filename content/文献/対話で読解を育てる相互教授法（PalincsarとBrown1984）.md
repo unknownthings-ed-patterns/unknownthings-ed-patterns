@@ -5,7 +5,7 @@ year: 1984
 tags: [文献, 読解方略, メタ認知, 段階的手放し]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-10-31
+updated: 2026-12-30
 source: "Palincsar, A. S., & Brown, A. L. (1984). Reciprocal teaching of comprehension-fostering and comprehension-monitoring activities. Cognition and Instruction, 1(2), 117–175. https://doi.org/10.1207/s1532690xci0102_1"
 source_check: 一部照合
 ---
@@ -43,6 +43,7 @@ PDF全59頁を保存。理論・介入手順（pp. 117–126, 130–135）、主
 
 ## 関連するWikiページ
 
+- [[文献/小5の算数のグループ学習で、説明役と質問役を順番に回すと、理解と話し合いの中身が変わるかを確かめる（町と中谷2014）]] — 算数のグループ学習に、説明役と質問役の形で取り入れた日本の研究
 - [[文献/幼稚園〜3年生の読解指導を研究から組み立てる（Shanahanほか2010）]] — 複数方略の指導形式の例として相互教授法を挙げる実践ガイド
 - [[パタン/段階的手放し]] — 対話の進行役を渡しながら、必要な援助を調整する。
 - [[パタン/メタ認知的モニタリング]] — 要約や問いを理解修復の手がかりにする。

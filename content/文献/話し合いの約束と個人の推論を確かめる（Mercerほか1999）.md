@@ -5,7 +5,7 @@ year: 1999
 tags: [文献, 対話, 協同学習, 思考]
 literature_status: integrated
 ingested: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-30
 source: "Mercer, N., Wegerif, R., & Dawes, L. (1999). Children’s talk and the development of reasoning in the classroom. British Educational Research Journal, 25(1), 95–111. doi:10.1080/0141192990250107."
 source_check: 一部照合
 ---
@@ -43,6 +43,7 @@ Mercer, N., Wegerif, R., & Dawes, L. (1999). Children’s talk and the developme
 
 ## 関連するWikiページ
 
+- [[文献/小6の国語で、熟練の先生が話し合いの約束を子どもと共有していく過程を、15時間の単元の発話から描く（松尾と丸野2007）]] — 約束を、話し合いの中で現れたときに示す日本の先生の事例
 - [[パタン/話し合う文化]] — 話し合いの約束を、練習して振り返る対象にする。
 - [[パタン/聴き合う文化]] — 皆の意見を聞くことと、理由を検討することをつなぐ。
 - [[パタン/考える文化]] — 共同の答えと個人の推論を別々に確かめる。

@@ -4,7 +4,7 @@ author: "Richard E. Clark, Paul A. Kirschner, John Sweller"
 year: 2012
 tags: [文献, 直接指導, 発見学習, 作業例, 認知負荷, 論争]
 ingested: 2026-10-31
-updated: 2026-11-06
+updated: 2026-12-30
 source: "Clark, R. E., Kirschner, P. A., & Sweller, J. (2012). Putting students on the path to learning: The case for fully guided instruction. American Educator, 36(1), 6–11."
 source_check: 原典照合
 ---
@@ -79,6 +79,7 @@ source_check: 原典照合
 
 | 種類 | ページ | 何がつながるか |
 | --- | --- | --- |
+| 文献 | [[文献/算数で「教えて考えさせる授業」に学校ぐるみで取り組むと、1年目と2年目で6年生の学力と図の使い方は変わるかを比べる（深谷ほか2017）]] | 先に教えてから考える授業に、日本の小学校が取り組んだ記録 |
 | パタン | [[パタン/練り上げ（比較検討の全体交流）]] | 本記事が「一部の手引き」の例とする流れと、形が似ている |
 | パタン | [[パタン/解説を先に渡さない（自得の設計）]] | 情報を与えずにおくことは知識の構成を助けない、という正反対の主張 |
 | パタン | [[パタン/段階的手放し]] | 明示的に始め、知識と技能が増えるにつれて減らす |

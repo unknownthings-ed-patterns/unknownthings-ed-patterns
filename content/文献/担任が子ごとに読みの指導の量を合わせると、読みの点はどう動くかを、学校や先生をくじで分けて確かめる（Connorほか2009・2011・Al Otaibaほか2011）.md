@@ -5,7 +5,7 @@ year: 2009
 tags: [文献, 読み, 個別化, 小学校, 無作為化比較, 相関と因果, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-30
 source: "Connor, C. M., Piasta, S. B., Fishman, B., Glasney, S., Schatschneider, C., Crowe, E., Underwood, P., & Morrison, F. J. (2009). Individualizing student instruction precisely: Effects of child by instruction interactions on first graders' literacy development. Child Development, 80(1), 77–100. ／Connor, C. M., Morrison, F. J., Fishman, B., Giuliani, S., Luck, M., Underwood, P. S., Bayraktar, A., Crowe, E. C., & Schatschneider, C. (2011). Testing the impact of child characteristics × instruction interactions on third graders' reading comprehension by differentiating literacy instruction. Reading Research Quarterly, 46(3), 189–221. ／Al Otaiba, S., Connor, C. M., Folsom, J. S., Greulich, L., Meadows, J., & Li, Z. (2011). Assessment data-informed guidance to individualize kindergarten reading instruction: Findings from a cluster-randomized control field trial. The Elementary School Journal, 111(4), 535–560."
 source_check: 一部照合
 ---
@@ -81,6 +81,7 @@ source_check: 一部照合
 
 ## 関連するWikiページ
 
+- [[文献/低所得の地域で、低学年の読む力がよく伸びる小学校と先生は何をしているかを、14校の教室で見る（Taylorほか1999）]] — 子どもに合わせて組み替える小グループを使っていた学校の観察
 - [[文献/読みに困難のある小学生への支援の効き方を確かめる（Neitzelほか2022）]] — 読みに困難のある子への支援をメタ分析で見た全体像。ここで読んだ三本は担任が学級の中で行う側
 - [[文献/低学年の読みの基礎技能を研究から組み立てる（Foormanほか2016）]] — 幼稚園から3年生の読みの基礎技能の実践ガイド。K3 の合成点の中身（文字と音・語の読み）が何にあたるかを読む手がかり
 - [[文献/読みの追加の指導を、境目の前後と始める時期と手引きの判定から確かめる（Baluほか2015・Gerstenほか2009の読みの手引き・Al Otaibaほか2014）]] — 同じ第9弾の束ね先。手引きが K1 を「学級の中で子ごとに変える」勧めの根拠にしている

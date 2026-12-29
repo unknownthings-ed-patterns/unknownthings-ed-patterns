@@ -5,7 +5,7 @@ year: 2004
 tags: [文献, 対話, 協同学習, 思考]
 literature_status: integrated
 ingested: 2026-10-18
-updated: 2026-11-06
+updated: 2026-12-30
 source: "Mercer, N., Dawes, L., Wegerif, R., & Sams, C. (2004). Reasoning as a scientist: Ways of helping children to use language to learn science. *British Educational Research Journal, 30*(3), 359–377. https://doi.org/10.1080/01411920410001689689"
 source_check: 一部照合
 ---
@@ -44,6 +44,7 @@ Mercer, N., Dawes, L., Wegerif, R., & Sams, C. (2004). Reasoning as a scientist:
 
 ## 関連するWikiページ
 
+- [[文献/対話的な授業の研修で、先生と子どもの話し方はどう変わったかを、録画した授業で数える（Alexanderほか2017中間報告）]] — 理由を言う発言が、研修を受けた学級で多かったことを数えた報告
 - [[パタン/話し合う文化]] — 対話の進め方を、日常の課題で練習する。
 - [[パタン/聴き合う文化]] — 相手の理由を受け取ってから、次の考えを出す。
 - [[パタン/グループ学習]] — 共同活動に、教師による内容と対話の支援を組み込む。

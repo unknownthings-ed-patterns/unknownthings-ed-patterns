@@ -5,7 +5,7 @@ year: 2008
 tags: [文献, 数学, 高校, 能力で分けない学級, 複雑指導, 公平さ, 縦断の事例研究, 質的研究, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Boaler, J., & Staples, M. (2008). Creating mathematical futures through an equitable teaching approach: The case of Railside School. Teachers College Record, 110(3), 608–645."
 source_check: 原典照合
 ---
@@ -104,6 +104,7 @@ Boaler の研究組織（youcubed）のサイトで公開されている PDF（�
 
 ## 関連するWikiページ
 
+- [[文献/グループ学習は、どんな課題で、どんなやり取りがあるときに実るかを、1980年代の研究から整理する（Cohen1992）]] — 複雑指導の開発者による、グループ学習の条件の整理
 - [[パタン/文化をつくる]] — 研究の裏づけ：多次元の評価と互いの学びへの責任が、学級の文化として数年続いた
 - [[パタン/熟慮的安全性]] — 研究の裏づけ：能力の割り当てと、「助けを求める責任」を伝えること
 - [[パタン/複雑指導（Complex Instruction）]] — Railside で使われた複雑指導の実践の一次資料

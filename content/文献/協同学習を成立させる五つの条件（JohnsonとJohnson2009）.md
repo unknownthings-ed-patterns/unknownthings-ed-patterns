@@ -5,7 +5,7 @@ year: 2009
 tags: [文献, 協同学習, 授業設計, 対話]
 literature_status: integrated
 ingested: 2026-10-15
-updated: 2026-12-24
+updated: 2026-12-30
 source: "Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. Educational Researcher, 38(5), 365–379. https://doi.org/10.3102/0013189X09339057"
 source_check: 一部照合
 ---
@@ -44,6 +44,7 @@ Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story
 
 ## 関連するWikiページ
 
+- [[文献/グループ学習は、どんな課題で、どんなやり取りがあるときに実るかを、1980年代の研究から整理する（Cohen1992）]] — 頼り合う関係を作るだけでは足りず、どんなやり取りが起きるかを見るべきだとする
 - [[パタン/グループ学習]] — 人数と継続期間の設計に、相互依存と個人の理解確認を加える。
 - [[パタン/聴き合う文化]] — 聴き方を協力に必要な技能として教える。
 - [[パタン/話し合う文化]] — 意見の違いを、相互の理解を促す活動にする。

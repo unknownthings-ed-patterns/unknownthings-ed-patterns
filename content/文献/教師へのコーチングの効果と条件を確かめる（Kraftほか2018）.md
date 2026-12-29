@@ -5,7 +5,7 @@ year: 2018
 tags: [文献, 教師の学び, 省察, フィードバック]
 literature_status: integrated
 ingested: 2026-10-17
-updated: 2026-11-22
+updated: 2026-12-30
 source: "Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on instruction and achievement: A meta-analysis of the causal evidence. Review of Educational Research, 88(4), 547–588. https://doi.org/10.3102/0034654318759268"
 source_check: 一部照合
 ---
@@ -44,6 +44,8 @@ Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on 
 教師自身の学びへの適用案として、一つの授業行動を焦点に、同僚の観察、具体的な対話、次の授業での試行、再観察を一組にする。例えば読書のカンファレンスで、子どもの根拠を聞けたかを観察する。教師の行動の変化と子どもの理解の変化を別々に記録し、支援が終わった後も続くか確かめる。この小さな実施案の効果や必要な回数を原典が直接保証するものではない。
 
 ## 関連するWikiページ
+
+- [[文献/形成的評価を、教師が自分で立てた計画で授業に入れると、生徒の成績は伸びるかを、24人の教師の小さな比べ合わせから確かめる（Wiliamほか2004）]] — 研究者が授業を見に行き、指図せずに話し合った取り組み
 
 - [[文献/個別指導の講師に生成AIがその場で返し方の案を出すと、子どもの算数の習得が増えるかを、講師を無作為に分けて確かめる（Wangほか2024）]] — 本論文を、コーチングは効くが人数を増やしにくい根拠として引き、教える最中に AI で熟練者の判断を届ける道具を試した
 - [[パタン/ピアコーチング]] — 教師自身の学びでは、観察・対話・再試行を継続して結ぶ。

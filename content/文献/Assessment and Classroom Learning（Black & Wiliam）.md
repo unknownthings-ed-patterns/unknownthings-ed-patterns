@@ -5,7 +5,7 @@ author: "Paul Black & Dylan Wiliam"
 year: 1998
 tags: [文献, 形成的評価, フィードバック, 評価, 自己評価, 動機づけ, 目標志向, 特別支援]
 source: "Black, P. & Wiliam, D.（1998）Assessment and classroom learning"
-updated: 2026-11-11
+updated: 2026-12-30
 source_check: 孫引き
 ---
 
@@ -186,6 +186,8 @@ Black, P., & Wiliam, D. (1998). Assessment and classroom learning. *Assessment i
 また、称賛あり0.09／なし0.34は研究群間の比較であり、両者とも正の平均である（原典p. 273、表2）。「すべての称賛が負の効果」という結論にはしない。自己への注意は直接測定されておらず、FITの説明仮説と観測結果を区別する（p. 276）。
 
 ## 関連するWikiページ
+
+- [[文献/形成的評価を、教師が自分で立てた計画で授業に入れると、生徒の成績は伸びるかを、24人の教師の小さな比べ合わせから確かめる（Wiliamほか2004）]] — このレビューのあと、著者たちが教師24人と教室で試した研究
 
 - [[文献/Developing the Theory of Formative Assessment（Black & Wiliam, 2009）]] — 本稿の11年後、同じ二人による理論篇。本稿が「効く」を証拠で示したのに対し、あちらは「なぜ・どのように効くのか」を扱い、定義そのものを「程度」と「決定」で書き直した
 - [[文献/Formative Assessment and the Design of Instructional Systems（Sadler）]] — 本稿が理論的支柱として繰り返し依拠する論文。ギャップ原則・自己評価の必要性・成績の逆効果はすべて Sadler 由来

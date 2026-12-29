@@ -5,7 +5,7 @@ year: 1988
 tags: [文献, フィードバック, 動機づけ]
 literature_status: integrated
 ingested: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-30
 source: "Butler, R. (1988). Enhancing and undermining intrinsic motivation: The effects of task-involving and ego-involving evaluation on interest and performance. *British Journal of Educational Psychology, 58*(1), 1–14. https://doi.org/10.1111/j.2044-8279.1988.tb00874.x"
 source_check: 一部照合
 ---
@@ -43,6 +43,8 @@ Butler, R. (1988). Enhancing and undermining intrinsic motivation: The effects o
 学習途中の課題で、できた箇所と次に試すことを短く返す機会を設ける。その後、何を直すと理解したかを本人に聞き、次の試行で使われたか確かめる。評点を伴う返却では、数字だけが記憶に残っていないかも見る。コメントが理解・使用されたことと、楽しさや興味の変化を別々に記録する。
 
 ## 関連するWikiページ
+
+- [[文献/発問・コメント・自己評価・テストの使い方を、教師と一緒に教室でどう変えたかをまとめる（Blackほか2002）]] — この実験を根拠に、点数をつけずに返した教師たちの工夫
 
 - [[パタン/記述式フィードバック]] — コメントの形式だけでなく、比較条件と使用の実態を確かめる。
 - [[パタン/自己レベルのフィードバック]] — 課題への情報が、他者との比較に埋もれないか確認する。

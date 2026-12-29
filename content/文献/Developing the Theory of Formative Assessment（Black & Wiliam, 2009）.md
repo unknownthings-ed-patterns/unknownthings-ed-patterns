@@ -5,7 +5,7 @@ author: "Paul Black & Dylan Wiliam"
 year: 2009
 tags: [文献, 形成的評価, フィードバック, 評価, 自己調整, 教室談話, 発問, 練り上げ, 特別支援]
 source: "Black, P. & Wiliam, D.（2009）Developing the theory of formative assessment"
-updated: 2026-11-25
+updated: 2026-12-30
 source_check: 一部照合
 ---
 
@@ -209,6 +209,9 @@ Black, P., & Wiliam, D. (2009). Developing the theory of formative assessment. *
 ---
 
 ## 関連するWikiページ
+
+- [[文献/形成的評価を、教師が自分で立てた計画で授業に入れると、生徒の成績は伸びるかを、24人の教師の小さな比べ合わせから確かめる（Wiliamほか2004）]] — この理論の前に行われた、教師24人との取り組みの成績の結果
+- [[文献/発問・コメント・自己評価・テストの使い方を、教師と一緒に教室でどう変えたかをまとめる（Blackほか2002）]] — 同じ取り組みの実践編。本稿もこの冊子の文章を引く
 
 - [[文献/Assessment and Classroom Learning（Black & Wiliam）]] — 本稿の前身。あちらが「効くという証拠」、こちらが「なぜ・どのように効くのかの理論」
 - [[文献/Formative Assessment and the Design of Instructional Systems（Sadler）]] — 1998年版が依拠した理論的支柱。本稿でも「産出の行為の中で」という句が SRL モデルへの入口として引かれている

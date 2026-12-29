@@ -5,7 +5,7 @@ year: 2021
 tags: [文献, 想起練習, 検索練習, 小テスト, 記憶, 教室での研究, 系統的レビュー, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 source: "Agarwal, P. K., Nunes, L. D., & Blunt, J. R. (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms. Educational Psychology Review, 33, 1409–1453（著者公開の受理稿を使用）"
 source_check: 原典照合
 ---
@@ -79,6 +79,7 @@ Agarwal, P. K., Nunes, L. D., & Blunt, J. R. (2021). Retrieval practice consiste
 - [[文献/小学生の想起練習を支える手がかり（Karpickeほか2014）]] — この総説に入った、小学生の実験の原典
 - [[文献/想起テストによる長期保持（RoedigerとKarpicke2006）]] — 実験室での大学生の実験
 - [[文献/学習方法の効果と適用条件（Dunloskyほか2013）]] — 学習方法全体の中での位置づけ
+- [[文献/思い出す・間をあける・まぜる練習は、ふだんの教室でも効くかを、小学校から高校の53の研究から確かめる（Ruitenburgほか2026）]] — 小学校から高校の教室に絞って、平均を出したメタ分析
 
 ## 展開したい問い
 

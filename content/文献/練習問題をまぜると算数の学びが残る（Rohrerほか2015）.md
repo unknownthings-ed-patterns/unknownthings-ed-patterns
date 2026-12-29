@@ -4,7 +4,7 @@ author: "Doug Rohrer, Robert F. Dedrick, Sandra Stershic"
 year: 2015
 tags: [文献, 算数, 練習, インターリービング, 間隔学習, 教室実験]
 ingested: 2026-10-31
-updated: 2026-12-23
+updated: 2026-12-30
 source: "Rohrer, D., Dedrick, R. F., & Stershic, S. (2015). Interleaved practice improves mathematics learning. Journal of Educational Psychology, 107(3), 900–908. https://doi.org/10.1037/edu0000001"
 source_check: 原典照合
 ---
@@ -96,6 +96,7 @@ source_check: 原典照合
 | パタン | [[パタン/問題の系列が足場を担う（一変数変化の連鎖）]] | 系列で積み上げたあと、どこでまぜるか |
 | パタン | [[パタン/間隔学習]] | まぜる練習は間隔をあけることを含む。両者の効果は分けていない |
 | パタン | [[パタン/練習の条件を変える（いつも同じ形で練習しない）]] | 練習の並べ方を変える別の形 |
+| 文献 | [[文献/思い出す・間をあける・まぜる練習は、ふだんの教室でも効くかを、小学校から高校の53の研究から確かめる（Ruitenburgほか2026）]] | この実験を含む、教室での研究のまとめ。小学校の算数の研究は2本だけ |
 | 文献 | [[文献/人の学び方の研究を授業の設計につなぐ（全米研究評議会2000）]] | 章の順の練習の弱点を、教室で確かめた研究 |
 | 文献 | [[文献/Making Things Hard on Yourself, But in a Good Way（Bjork & Bjork, 2011）]] | 交互にまぜることを望ましい困難として扱う |
 | 文献 | [[文献/復習間隔と保持期間を合わせて考える（Cepedaほか2006）]] | 間隔をあける効果の総説（同じ著者を含む） |

@@ -5,7 +5,7 @@ source: "Rubie-Davies, C. M., & Hattie, J. A. (2024). The powerful impact of tea
 author: "Christine M. Rubie-Davies, John A. Hattie"
 year: 2024
 ingested: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-30
 source_check: 原典照合
 ---
 
@@ -105,6 +105,7 @@ PubMed Central の無料公開版（CC BY-NC-ND 4.0、全29頁）を、利用者
 
 ## 関連Wikiページ
 
+- [[文献/とくに優れた1年生の先生は、読み書きをどう教えているかを、9人の教室を半年見て描く（Wharton-McDonaldほか1997）]] — すべての子に高い期待をもちつづけた1年生の先生たちの観察
 - [[パタン/成長マインドセット]] — 子どもを違えて扱う先生は、知能は固定したものと考えていた
 - [[パタン/脱トラッキング（De-tracking）]] — 期待の高い先生は力を混ぜたグループ、低い先生は学級の中の力別グループを使っていた
 - [[パタン/S3.公平な待遇（公平感）]] — 子どもは扱いの違いに、小学1年生から気づいている

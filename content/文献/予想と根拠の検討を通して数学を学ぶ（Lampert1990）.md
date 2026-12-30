@@ -5,7 +5,7 @@ year: 1990
 tags: [文献, 算数, 数学, 授業設計, 思考]
 literature_status: integrated
 ingested: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-30
 source: "Lampert, M. (1990). When the problem is not the question and the solution is not the answer: Mathematical knowing and teaching. American Educational Research Journal, 27(1), 29–63. https://doi.org/10.3102/00028312027001029"
 source_check: 原典照合
 ---
@@ -46,6 +46,7 @@ Lampert, M. (1990). When the problem is not the question and the solution is not
 
 ## 関連するWikiページ
 
+- [[文献/小5の「人間とは何か」の単元づくりから、考え方を学ぶ授業の工夫を読む（Bruner1966）]] — その学問のように予想し、言い合う
 - [[パタン/数学のクラス規範]] — 答えを決める根拠を、授業中のやり取りで具体化する。
 - [[パタン/考える文化]] — 考えを修正する過程を、日々の学びの一部として扱う。
 - [[パタン/深める問い]] — 答えの背後にある前提を、別の例で確かめる。

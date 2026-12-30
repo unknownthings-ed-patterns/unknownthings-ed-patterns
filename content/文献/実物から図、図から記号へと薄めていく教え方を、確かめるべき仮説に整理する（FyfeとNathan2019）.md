@@ -5,7 +5,7 @@ year: 2019
 tags: [文献, 具体から抽象へ, 半具体物, 実物を見せる, 具体性の漸減, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-02
-updated: 2026-11-05
+updated: 2026-12-30
 source: "Fyfe, E. R., & Nathan, M. J. (2019). Making “concreteness fading” more concrete as a theory of instruction for promoting transfer. Educational Review, 71(4), 403–422."
 source_check: 原典照合
 ---
@@ -61,6 +61,7 @@ Fyfe, E. R., & Nathan, M. J. (2019). Making “concreteness fading” more concr
 
 ## 関連するWikiページ
 
+- [[文献/小5の「人間とは何か」の単元づくりから、考え方を学ぶ授業の工夫を読む（Bruner1966）]] — 棒や積み木から図へ進む、ブルーナーの単元の例
 - [[文献/子どもが手で身振りをすると、算数の新しい考えが生まれるかを確かめる（Goldin-Meadowほか2009・NovackとGoldin-Meadow2015）]] — 物を動かす学びから、物を離れた身振りへ移ると応用が利くという研究
 - [[パタン/具体から抽象へ]] — 具体性の漸減
 - [[パタン/半具体物]] — 具体性の漸減

@@ -5,7 +5,7 @@ year: 2003
 tags: [文献, 類推, 類推による符号化, 事例比較, 転移, スキーマ, 大学生, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Gentner, D., Loewenstein, J., & Thompson, L. (2003). Learning and transfer: A general role for analogical encoding. Journal of Educational Psychology, 95(2), 393–408."
 source_check: 原典照合
 ---
@@ -86,6 +86,7 @@ Gentner, D., Loewenstein, J., & Thompson, L. (2003). Learning and transfer: A ge
 
 ## 関連するWikiページ
 
+- [[文献/道徳で、似たたとえを見せるのと「似ているものを書いて」と促すのでは、どちらが働く意味の読み取りを助けるかを、小6で比べる（三輪2012）]] — 道徳の話と、つくりの似たたとえを並べた6年生
 - [[パタン/類推的学習①]] — 研究の裏づけ：二つの事例を比べると、原理がつかめて新しい場面で使える
 - [[パタン/比較による精緻化]] — 研究の裏づけ：比べることで、一つずつ読むより原理がくわしく書ける
 - [[文献/Structure-Mapping（Gentner, 1983）]] — 同じ著者の構造写像の理論。この研究はそれを学びの方法として確かめたもの

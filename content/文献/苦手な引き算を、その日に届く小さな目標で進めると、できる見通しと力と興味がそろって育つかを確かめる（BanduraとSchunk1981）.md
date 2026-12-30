@@ -5,7 +5,7 @@ year: 1981
 tags: [文献, 近い目標, 自己効力感, 内発的興味, 算数, 引き算, スモールステップ, 無作為化比較, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-06
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Bandura, A., & Schunk, D. H. (1981). Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation. Journal of Personality and Social Psychology, 41(3), 586–598."
 source_check: 原典照合
 ---
@@ -86,6 +86,7 @@ Bandura, A., & Schunk, D. H. (1981). Cultivating competence, self-efficacy, and 
 
 ## 関連するWikiページ
 
+- [[文献/3・4年生の九九の2分間練習に、前の日より1問多い目標と、自分で塗るグラフを足すと、解ける数は伸びるかを比べる（尾之上ほか2017）]] — 前の日より1問多い目標で進める、日本の九九の練習
 - [[パタン/オンボーディング]] — 研究の裏づけ：その日に届く小さな目標で、できるという見通し・力・興味がそろって育つ
 - [[パタン/スモールステップ]] — 課題を小さな成功の連続に分ける
 - [[パタン/目標設定]] — 目標は近いほど、自分を動かす働きが起きやすい

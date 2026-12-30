@@ -5,7 +5,7 @@ year: 2016
 tags: [文献, 人格教育, 社会性と情動の学習, 学校の文化, 内在化, レビュー, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Berkowitz, M. W., Bier, M. C., & McCauley, B. (2016). Effective features and practices that support character development. Invited paper for the National Academies of Sciences, Engineering, and Medicine Workshop on Defining and Measuring Character and Character Education."
 source_check: 原典照合
 ---
@@ -94,6 +94,7 @@ Berkowitz, M. W., Bier, M. C., & McCauley, B. (2016). *Effective features and pr
 
 ## 関連するWikiページ
 
+- [[文献/小4の学級全員に、頼み方や断り方などを10回教えると、苦手な子の自己評価と先生の評価は変わるかを、2学級で比べる（藤枝と相川2001）]] — 社会的スキルを学級活動で教えた、日本の小さな比べ
 - [[パタン/文化の人格]] — 研究の裏づけ：人格を育てる手立ての束（六つの原則）と、行動をかたちづくることと人を育てることの違い
 - [[パタン/文化をつくる]] — 研究の裏づけ：もっとも多くのレビューが挙げたのは「学校全体で人格を育てる文化」
 - [[文献/社会性と情動の学習を設計し確かめる（Durlakほか2011）]] — 八つのレビューの中で唯一の正式なメタ分析

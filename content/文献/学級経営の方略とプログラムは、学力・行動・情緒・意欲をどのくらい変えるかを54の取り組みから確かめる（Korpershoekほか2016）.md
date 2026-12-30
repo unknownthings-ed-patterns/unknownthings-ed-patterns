@@ -5,7 +5,7 @@ year: 2016
 tags: [文献, 学級経営, 学級の規範, 社会性と情動の学習, 小学校, メタ分析, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-04
-updated: 2026-11-06
+updated: 2026-12-30
 source: "Korpershoek, H., Harms, T., de Boer, H., van Kuijk, M., & Doolaard, S. (2016). A meta-analysis of the effects of classroom management strategies and classroom management programs on students' academic, behavioral, emotional, and motivational outcomes. Review of Educational Research, 86(3), 643–680."
 source_check: 原典照合
 ---
@@ -101,6 +101,8 @@ Korpershoek, H., Harms, T., de Boer, H., van Kuijk, M., & Doolaard, S. (2016). A
 
 ## 関連するWikiページ
 
+- [[文献/小4の学級全員に、頼み方や断り方などを10回教えると、苦手な子の自己評価と先生の評価は変わるかを、2学級で比べる（藤枝と相川2001）]] — 学級単位の社会的スキルの訓練を、2学級で比べた日本の研究
+- [[文献/「命を大切に、心を大切に、人の勉強を邪魔しない」という学級の標語を、先生と小3がどう使っていくかを、1年の記録から読む（岸野と無藤2009）]] — 一つの学級で、標語が使われていく過程の記録
 - [[パタン/文化をつくる]] — 研究の裏づけ：学級の規範づくりと社会性・情動の学習
 - [[パタン/環境調整]] — 研究の裏づけ：子どもを変える前に、学級の環境と教師の関わりを整える
 - [[文献/年度はじめの3週間に手順を教えることが、1年の学級を左右するかを確かめる（Emmerほか1979・Evertson1988）]] — 年度はじめの規則と手順の観察研究と実験

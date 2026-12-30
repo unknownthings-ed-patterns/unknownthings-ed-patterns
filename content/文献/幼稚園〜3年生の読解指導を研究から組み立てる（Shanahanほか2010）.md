@@ -5,7 +5,7 @@ source: "Shanahan, T., et al. (2010). Improving reading comprehension in kinderg
 author: "Timothy Shanahan, Kim Callison, Christine Carriere, Nell K. Duke, P. David Pearson, Christopher Schatschneider, Joseph Torgesen"
 year: 2010
 ingested: 2026-10-31
-updated: 2026-11-06
+updated: 2026-12-30
 source_check: 原典照合
 ---
 
@@ -85,6 +85,7 @@ source_check: 原典照合
 
 | 種類 | ページ | 何がつながるか |
 | --- | --- | --- |
+| 文献 | [[文献/小4の9人に「問い・説明・答え」の組み立てを教えて読み、同じ組み立てで書くと、説明文の読み書きはどう変わるかを見る（深谷と戸部と立見2017）]] | 文章の組み立てを教えた、日本の4年生9人の実践 |
 | パタン | [[パタン/読解の7プロセス]] | 6つの方略と根拠の強さ。単独で確かめられた方略とそうでない方略 |
 | パタン | [[パタン/段階的手放し]] | だんだん任せることの効果そのものは比較されていない |
 | パタン | [[パタン/構造方略（標識化）]] | 文章の構造を教える（moderate）。手がかり語に頼りきらない |

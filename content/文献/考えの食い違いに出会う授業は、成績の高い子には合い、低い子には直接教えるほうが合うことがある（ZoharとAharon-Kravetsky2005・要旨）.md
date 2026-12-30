@@ -5,7 +5,7 @@ year: 2005
 tags: [文献, 認知的コンフリクト, 直接指導, 理科, 学力差, 変数の制御, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 source: "Zohar, A., & Aharon-Kravetsky, S. (2005). Exploring the effects of cognitive conflict and direct teaching for students of different academic levels. Journal of Research in Science Teaching, 42(7), 829–855"
 source_check: 要旨のみ
 ---
@@ -53,6 +53,7 @@ Zohar, A., & Aharon-Kravetsky, S. (2005). Exploring the effects of cognitive con
 
 ## 関連するWikiページ
 
+- [[文献/小4の理科で、役割を回しながら話し合うと、電流の考えはどこまで進み、どこで行き詰まり、何で越えるかを、10時間の記録から読む（高垣と田原2005）]] — 食い違いで行き詰まった話し合いを、模型で助けた授業
 - [[パタン/認知的コンフリクト]] — 効く子と、さまたげになる子がいるかもしれない
 - [[パタン/ゆさぶり発問]] — 学級全体をゆさぶるとき、だれが置いていかれるか
 - [[文献/割合の誤答を選択肢に並べて話し合うと、6年生は元の値段を求めるわけを説明できるようになるかを、一つの学級で確かめる（村上2019）]] — 解消の手順を組み込んだ、日本の6年生の実践

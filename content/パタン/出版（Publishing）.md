@@ -4,7 +4,7 @@ status: complete
 tags: [パタン, 国語, 作文指導, ライティング・ワークショップ, 出版, 公開, 動機づけ]
 source: "Muschla, G.R.（2006）Writing Workshop Survival Kit, 2nd ed. Jossey-Bass. / Atwell, N.（1998）In the Middle. Heinemann."
 related: []
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 # 出版（Publishing）
@@ -139,6 +139,7 @@ Muschla第2版（2006）で追加された章。ワープロを使った推敲�
 - ただし出版を「負担の大きい特別な作業」にすると持続しない——作家の椅子のような小さな出版を週の習慣にすることが持続の鍵
 
 ## 関連パタン
+- [[文献/前の人の続きを書く「リレー作文」を1日10分、3週間続けると、作文が苦手な小3は書くことが好きになるかを追う（小野田2012）]] — 次の日には、友だちが読む
 - [[パタン/ルーブリック]] — 読者に届ける前の見直しで、基準が推敲の助けになる
 - [[パタン/作家の椅子（Author's Chair）]] — 届け先を考える前段として、身近な聴き手に読む場になる
 
@@ -211,5 +212,5 @@ Atwell, N. (1998). *In the Middle: New Understandings About Writing, Reading, an
 <!-- source-check: 自動生成。手で編集しない。文献ページの frontmatter の source_check から作る -->
 このページが引く文献を、本 Wiki が原典でどこまで確かめたかで分けた。くわしくは各文献ページの「書誌・確認した範囲」や「原文との照合」へ。
 
-- **原典照合**（原典にあたって、引用や要約を照らした）：[[文献/Writing Workshop Survival Kit（Muschla）|Muschla]]
+- **原典照合**（原典にあたって、引用や要約を照らした）：[[文献/前の人の続きを書く「リレー作文」を1日10分、3週間続けると、作文が苦手な小3は書くことが好きになるかを追う（小野田2012）|小野田2012]]・[[文献/Writing Workshop Survival Kit（Muschla）|Muschla]]
 - **一部照合**（原典の一部の章や頁だけを読んで確かめた）：[[文献/Teaching Elementary School Students to Be Effective Writers（Graham et al., 2012）|Graham et al., 2012]]

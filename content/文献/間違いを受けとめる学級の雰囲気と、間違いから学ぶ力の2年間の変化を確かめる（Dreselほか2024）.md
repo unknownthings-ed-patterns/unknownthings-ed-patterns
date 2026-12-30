@@ -5,7 +5,7 @@ year: 2024
 tags: [文献, 間違い, 誤りの雰囲気, 心理的安全性, 学級の文化, 算数・数学, 縦断研究, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-30
 source: "Dresel, M., Daumiller, M., Spear, J., Janke, S., Dickhäuser, O., & Steuer, G. (2024). Learning from errors in mathematics classrooms: Development over 2 years in dependence of perceived error climate. British Journal of Educational Psychology, 95(1), 180–196."
 source_check: 原典照合
 ---
@@ -110,6 +110,7 @@ Dresel, M., Daumiller, M., Spear, J., Janke, S., Dickhäuser, O., & Steuer, G. (
 
 ## 関連するWikiページ
 
+- [[文献/小5の「混み具合」の授業で、友だちの間違った解き方を聞くと、だれが正しい解き方のわけまで書けるようになるかを比べる（河﨑2010）]] — 間違いの発表から、だれが学べたか
 - [[パタン/心理的安全性（コンフォートゾーン）]] — 研究の裏づけ：間違いを受けとめる学級の雰囲気
 - [[パタン/間違いや失敗から学ぶ文化]] — 研究の裏づけ：誤りの雰囲気と、間違いから学ぶ力の変化
 - [[文献/誤りを訂正につないで学ぶ（Metcalfe2017）]] — 間違いから学ぶ仕組みの総説。こちらは学級の雰囲気の側から

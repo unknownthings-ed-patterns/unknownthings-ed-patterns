@@ -5,7 +5,7 @@ year: 2008
 tags: [文献, 自己調整, メタ認知, 学習方略]
 literature_status: integrated
 ingested: 2026-10-16
-updated: 2026-11-04
+updated: 2026-12-30
 source: "Dignath, C., Buettner, G., & Langfeldt, H.-P. (2008). How can primary school students learn self-regulated learning strategies most effectively? A meta-analysis on self-regulation training programmes. Educational Research Review, 3, 101–129. https://doi.org/10.1016/j.edurev.2008.02.003"
 source_check: 一部照合
 ---
@@ -42,6 +42,7 @@ Dignath, C., Buettner, G., & Langfeldt, H.-P. (2008). How can primary school stu
 以下はWiki側の提案。課題の前に使う方法を一つ選び、終わりに「どこで使ったか」「役立ったか」「次はどうするか」を短く話す。教師は本人の感想と実際のノート・説明を照合し、必要なら方法を実演する。特別支援の場面では、このレビューを直接の効果保証とせず、支援量と本人の変化を個別に記録する。
 
 ## 関連するWikiページ
+- [[文献/自分のペースで進める算数の授業で、小3と小4はどう助け合い、だれの学びが止まるかを、複式学級の4時間の録画から読む（住田2026）]] — 自分のペースで進める授業で、助け合いを録画から読んだ
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]]
 
 - [[パタン/自己調整]] — 方略の使い方と使う理由を一緒に支える。

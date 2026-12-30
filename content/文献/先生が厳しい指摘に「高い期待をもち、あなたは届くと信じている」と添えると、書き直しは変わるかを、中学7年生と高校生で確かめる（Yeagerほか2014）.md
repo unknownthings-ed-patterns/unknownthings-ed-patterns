@@ -5,7 +5,7 @@ year: 2014
 tags: [文献, フィードバック, 信頼, 賢い介入, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-30
 source: "Yeager, D. S., Purdie-Vaughns, V., Garcia, J., Apfel, N., Brzustoski, P., Master, A., Hessert, W. T., Williams, M. E., & Cohen, G. L. (2014). Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide. Journal of Experimental Psychology: General, 143(2), 804–824."
 source_check: 一部照合
 ---
@@ -58,6 +58,7 @@ Yeager, D. S., Purdie-Vaughns, V., Garcia, J. ほか (2014). Breaking the cycle 
 作文や答案への指摘に、「ここを直すと伸びる。あなたなら届くと思って書いている」という一行を添える。添えるなら、型どおりの一行ではなく、その子の作品の具体的な箇所と結びつける。書き直しの提出と、直した箇所を記録して、効いたかを自分の教室で確かめる。原典が日本の教室でこの一行の効果を示したわけではない。
 
 ## 関連するWikiページ
+- [[文献/課題を突きつけることと、子どもを理解することを、先生は両立できるかを、小学校の先生191人への質問紙から調べる（弓削2012）]] — 突きつけることと、理解することの両立
 - [[パタン/研究の中の堪能者を読む（だれに・どんな条件で効いたか）]]
 
 - [[文献/入学前に「つまずきはよくあり、乗り越えられる」と伝える短い介入が、だれに効いたかを確かめる（Yeagerほか2016）]] — 同じ筆頭著者の、読み方を変える短い手立ての別の研究

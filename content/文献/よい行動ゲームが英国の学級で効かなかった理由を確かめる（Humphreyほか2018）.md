@@ -5,7 +5,7 @@ year: 2018
 tags: [文献, 学級経営, 行動支援, 無作為化比較, 根拠の強さ, 再現されず]
 literature_status: integrated
 ingested: 2026-11-01
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Humphrey, N., Hennessey, A., Ashworth, E., Frearson, K., Black, L., Petersen, K., Wo, L., Panayiotou, M., Lendrum, A., Wigelsworth, M., Birchinall, L., Squires, G., & Pampaka, M. (2018). Good Behaviour Game: Evaluation report and executive summary. Education Endowment Foundation."
 source_check: 一部照合
 ---
@@ -69,6 +69,7 @@ Humphrey, N., Hennessey, A., Ashworth, E., Frearson, K., Black, L., Petersen, K.
 
 ## 関連するWikiページ
 
+- [[文献/小5の2学級で、友だちに教わったことを付箋で報告する活動に、班全員でもらえるシールを足すと、報告と助け合いは増えるかを確かめる（岩本と園山2021）]] — 班でもらうシールで、助け合いの報告が増えた日本の2学級
 - [[文献/学校での行動の手立てが、どの学級・どの子に効いたかを確かめる（英国EEF2019）]] — この試験を「ほめる仕組みだけのプログラムは再現されなかった」と紹介した指針
 - [[文献/支援員の配置を学校全体で変えても学力は伸びなかったことを確かめる（MITAの評価2021）]] — 同じ型：比べる側の学校も同じ方向に動いていた
 - [[文献/小学校の教室での行動上の問題を減らす（Epsteinほか2008）]] — 米国の小学校の行動上の問題の実践ガイド

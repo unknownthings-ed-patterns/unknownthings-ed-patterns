@@ -5,7 +5,7 @@ author: "Paul Black & Dylan Wiliam"
 year: 2009
 tags: [文献, 形成的評価, フィードバック, 評価, 自己調整, 教室談話, 発問, 練り上げ, 特別支援]
 source: "Black, P. & Wiliam, D.（2009）Developing the theory of formative assessment"
-updated: 2026-12-30
+updated: 2026-12-31
 source_check: 一部照合
 ---
 
@@ -210,6 +210,7 @@ Black, P., & Wiliam, D. (2009). Developing the theory of formative assessment. *
 
 ## 関連するWikiページ
 
+- [[文献/「手伝えばできること」と「発達の最近接領域」は、どこが違うのかを、ヴィゴツキーの文章から整理する（Chaiklin2003）]] — この論文が引いた、チャイクリンの章
 - [[文献/形成的評価を、教師が自分で立てた計画で授業に入れると、生徒の成績は伸びるかを、24人の教師の小さな比べ合わせから確かめる（Wiliamほか2004）]] — この理論の前に行われた、教師24人との取り組みの成績の結果
 - [[文献/発問・コメント・自己評価・テストの使い方を、教師と一緒に教室でどう変えたかをまとめる（Blackほか2002）]] — 同じ取り組みの実践編。本稿もこの冊子の文章を引く
 

@@ -5,7 +5,7 @@ year: 2020
 tags: [文献, 胚細胞, 発達的教授, ダヴィドフ, 二重の動き, 設計実験, 小学校, 質的研究, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-31
 source: "Hedegaard, M. (2020). Ascending from the abstract to the concrete in school teaching — the double move between theoretical concepts and children's concepts. Psychological Science and Education, 25(5), 44–57."
 source_check: 原典照合
 ---
@@ -104,6 +104,7 @@ Hedegaard, M. (2020). Ascending from the abstract to the concrete in school teac
 
 ## 関連するWikiページ
 
+- [[文献/教科の言葉を習った日から、子どもの中で何が育ち始めるかを、ヴィゴツキーの学説から読む（中村2002）]] — 生活の言葉と教科の言葉が近づく、という学説
 - [[パタン/キーコンセプト（胚細胞的概念）]] — 研究の裏づけ：胚細胞のモデルで小学校の3年間の授業を組んだ設計実験
 - [[パタン/胚細胞モデル]] — 胚細胞のモデルを教師が作り、子どもが自分のモデルを描く
 - [[文献/胚細胞から具体へ上向する学びを、学校の外の三つの研究から描く（Engeström2020）]] — 同じ号の論文。胚細胞の理論（学校の外の研究から）

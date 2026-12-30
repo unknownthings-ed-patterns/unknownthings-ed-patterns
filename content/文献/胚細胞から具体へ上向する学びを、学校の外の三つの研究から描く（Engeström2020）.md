@@ -5,7 +5,7 @@ year: 2020
 tags: [文献, 胚細胞, 抽象から具体への上向, 拡張的学習, 活動理論, ダヴィドフ, 理論, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-04
-updated: 2026-11-06
+updated: 2026-12-31
 source: "Engeström, Y. (2020). Ascending from the abstract to the concrete as a principle of expansive learning. Psychological Science and Education, 25(5), 31–43."
 source_check: 原典照合
 ---
@@ -113,6 +113,7 @@ Engeström, Y. (2020). Ascending from the abstract to the concrete as a principl
 
 ## 関連するWikiページ
 
+- [[文献/教科の言葉を習った日から、子どもの中で何が育ち始めるかを、ヴィゴツキーの学説から読む（中村2002）]] — ダヴィドフが批判した「科学的概念」の説明
 - [[パタン/キーコンセプト（胚細胞的概念）]] — 研究の裏づけ：胚細胞の5つの性質と、抽象から具体への上向
 - [[パタン/胚細胞モデル]] — 研究の裏づけ：胚細胞・学習行為・三つの研究の胚細胞
 - [[文献/共通点を集めるのではなく、既に知っていることをつなぎ直して抽象をつくる過程を、二人の生徒の対話から描く（OzmantarとMonaghan2007）]] — 同じダヴィドフの原理を、二人の高校生の抽象の形成で描いた質的研究

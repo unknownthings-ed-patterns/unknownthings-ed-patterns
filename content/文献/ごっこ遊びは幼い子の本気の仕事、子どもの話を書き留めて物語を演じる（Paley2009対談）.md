@@ -4,7 +4,7 @@ author: "Vivian Gussin Paley（聞き手：American Journal of Play）"
 year: 2009
 tags: [文献, ごっこ遊び, 遊び, 物語, 幼児教育, 実践ジャーナル, ヴィヴィアン・ペイリー, 実践記録]
 ingested: 2026-11-26
-updated: 2026-12-30
+updated: 2026-12-31
 source: "Paley, V. G. (2009). The importance of fantasy, fairness, and friendship in children's play: An interview with Vivian Gussin Paley. American Journal of Play, 2(2), 121–138."
 source_check: 原典照合
 ---
@@ -89,6 +89,7 @@ Paley, V. G. (2009). The importance of fantasy, fairness, and friendship in chil
 
 ## 関連Wikiページ
 
+- [[文献/ごっこ遊びの中で、幼い子はなぜ「頭一つ分、背が高く」なるのかを、ヴィゴツキーの講義から読む（Vygotsky1933講義）]] — 遊びの中で「頭一つ分、背が高く」なる、という理論
 - [[文献/物語で考えることは、論理で考えることと何が違うかを、ブルーナーの説から読む（今井2010・Bruner2012）]] — 物語が、自分と文化を作るという理論
 - [[パタン/ごっこ遊び]] — ごっこ遊びは幼い子の本気の仕事で、抽象的な思考への入り口
 - [[パタン/ストーリーテリング（語りの時間）]] — 子どもが語った物語を書き取り、学級で演じる

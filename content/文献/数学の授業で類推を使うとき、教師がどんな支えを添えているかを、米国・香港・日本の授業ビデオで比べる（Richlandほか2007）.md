@@ -5,7 +5,7 @@ year: 2007
 tags: [文献, 類推, 数学, 中学2年, 授業ビデオ, TIMSS, 身ぶり, 視覚的な手がかり, 観察, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Richland, L. E., Zur, O., & Holyoak, K. J. (2007). Cognitive supports for analogies in the mathematics classroom. Science, 316(5828), 1128–1129."
 source_check: 原典照合
 ---
@@ -84,6 +84,7 @@ Richland, L. E., Zur, O., & Holyoak, K. J. (2007). Cognitive supports for analog
 
 ## 関連するWikiページ
 
+- [[文献/小4の「和が一定」の授業で、似た場面を自分で思い出して共通点を探すと、変わり方のわけの説明は深まるかを比べる（吉田2025）]] — 日本の4年生が、似た場面を自分で思い出して比べた授業
 - [[パタン/類推的学習①]] — 研究の裏づけ：類推は、支えを添えてはじめて生きる（日本・香港の授業の観察）
 - [[パタン/シグニファイア]] — 研究の裏づけ：対応を位置・矢印・身ぶりで示す
 - [[文献/二つの事例を一つずつ読むのではなく比べると、共通の原理がつかめて新しい場面で使えるかを、三つの実験で確かめる（Gentnerほか2003）]] — 著者が根拠に挙げる、比べることの実験（注13）

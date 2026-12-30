@@ -5,7 +5,7 @@ year: 1987
 tags: [文献, フィードバック, 評価, 評定, 称賛, 内発的動機づけ, 課題関与, 自我関与, 小学校, 実験, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-11
-updated: 2026-11-25
+updated: 2026-12-30
 source: "Butler, R. (1987). Task-involving and ego-involving properties of evaluation: Effects of different feedback conditions on motivational perceptions, interest, and performance. Journal of Educational Psychology, 79(4), 474–482."
 source_check: 原典照合
 ---
@@ -75,6 +75,7 @@ Butler, R. (1987). Task-involving and ego-involving properties of evaluation: Ef
 
 ## 関連するWikiページ
 
+- [[文献/先生が授業中にほめた回数を自分で数えると、ほめ言葉と子どもの授業参加は増えるかを、小1と小3の3学級で確かめる（庭山と松見2016）]] — ほめ言葉と授業への参加を、日本の小学校で調べた研究
 - [[パタン/学習のための評価（A4L）]] — 形成的評価の中で、評点よりコメントで返す根拠
 - [[パタン/評定（成績評価）]] — 評点は高くても低くても、注意を自分の能力に向ける
 - [[パタン/記述式フィードバック]] — 作業に合わせた1文のコメントが、成績と興味を保った

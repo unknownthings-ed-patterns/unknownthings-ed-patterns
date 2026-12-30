@@ -5,7 +5,7 @@ year: 2024
 tags: [文献, フィードバック, ルーブリック, お手本, 意見文, 外国語としての英語, 言語間の転移, 無作為化比較, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-12-23
+updated: 2026-12-30
 source: "Peltzer, K., Lira Lorca, A., Krause, U.-M., & Busse, V. (2024). Effects of formative feedback on argumentative writing in English and cross-linguistic transfer to German. Learning and Instruction, 92, 101935."
 source_check: 原典照合
 ---
@@ -107,6 +107,7 @@ Peltzer, K., Lira Lorca, A., Krause, U.-M., & Busse, V. (2024). Effects of forma
 
 ## 関連するWikiページ
 
+- [[文献/小2の意見文で、反対の意見への言い返しを、子どもの言葉からつくった型で書けるようになるまでを、5時間の授業で追う（小野田と松村2016）]] — 2年生が、子どもの言葉からつくった型で意見文を書く日本の実践
 - [[パタン/イメージ]] — 研究の裏づけ：お手本の文章と要素ごとの表で、目指す姿を具体的に示す
 - [[パタン/ルーブリック]] — 研究の裏づけ：要素ごとのルーブリック＋お手本は、書き込みのコメントの約半分の手間
 - [[パタン/記述式フィードバック]] — 研究の裏づけ：書き込みのコメントを足しても、伸びは大きくならなかった

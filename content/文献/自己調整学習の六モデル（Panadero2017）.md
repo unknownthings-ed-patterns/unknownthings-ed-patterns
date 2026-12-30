@@ -6,7 +6,7 @@ year: 2017
 tags: [文献, 自己調整, メタ認知, 動機づけ, 学習方略]
 literature_status: integrated
 ingested: 2026-10-14
-updated: 2026-11-05
+updated: 2026-12-31
 source: "Panadero, E. (2017). A review of self-regulated learning: Six models and four directions for research. Frontiers in Psychology, 8, Article 422. https://doi.org/10.3389/fpsyg.2017.00422"
 source_check: 原典照合
 ---
@@ -78,6 +78,7 @@ Panadero, E. (2017). A review of self-regulated learning: Six models and four di
 
 ## 関連するWikiページ
 
+- [[文献/大村はまが手作りした「てびき」や資料376件は、中学生が自分で学ぶことの、どこを支えていたかを数える（八木澤ほか2026）]] — 今の枠組みで、大村はまのプリントを数える
 - [[パタン/自己調整]] — 循環モデルの共通点と違いを明確にする。
 - [[パタン/メタ認知的モニタリング]] — モニタリングを基準との照合と行動変更に接続する。
 - [[パタン/目標設定]] — 目標を固定せず遂行中の証拠で見直す。

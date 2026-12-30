@@ -5,7 +5,7 @@ year: 2015
 tags: [文献, 具体物, 算数, 幼児教育, モンテッソーリ, 具体から抽象へ, 認知科学, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-05
-updated: 2026-12-30
+updated: 2026-12-31
 source: "Laski, E. V., Jor'dan, J. R., Daoust, C., & Murray, A. K. (2015). What makes mathematics manipulatives effective? Lessons from cognitive science and Montessori education. SAGE Open, 5(2), 1–8."
 source_check: 原典照合
 ---
@@ -79,6 +79,7 @@ Laski, E. V., Jor'dan, J. R., Daoust, C., & Murray, A. K. (2015). What makes mat
 
 ## 関連するWikiページ
 
+- [[文献/具体物を渡しても算数が分かるとは限らないのはなぜか、子どもが自分で作る図や書き方から始める道を、オランダの研究から読む（Gravemeijer1994）]] — 具体物だけでは伝わらないわけと、子どもの図から始める道
 - [[文献/平行四辺形の面積の授業の「まとめ」に小6は何を書き、それは1か月半後の問題の解き方とどうつながるかを読む（佐藤誠子2015）]] — 物を見ただけで止まる子の、授業のまとめ
 - [[パタン/熟慮的教材教具]] — 研究の裏づけ：算数の具体物を効かせる四つの原則
 - [[パタン/具体から抽象へ]] — ブロック → 図 → 式の順に薄める

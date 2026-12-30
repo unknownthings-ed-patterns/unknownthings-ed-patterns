@@ -5,7 +5,7 @@ year: 2022
 tags: [文献, 知的障害, 特別支援, 算数, 数の理解, 明示的指導, 操作物, 系統的レビュー]
 literature_status: integrated
 ingested: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 source: "Schnepel, S., & Aunio, P. (2022). A systematic review of mathematics interventions for primary school students with intellectual disabilities. European Journal of Special Needs Education, 37(4), 663–678"
 source_check: 原典照合
 ---
@@ -85,6 +85,7 @@ Schnepel, S., & Aunio, P. (2022). A systematic review of mathematics interventio
 
 ## 関連するWikiページ
 
+- [[文献/「水道方式」の遠山啓は、1963年ごろから、教え方の体系より目の前の子どもと授業を見るようになったことを、本人の文章からたどる（佐藤英二2011）]] — 「お客さん」だった子の興味に驚いた、遠山啓の歩み
 - [[特別支援/特別支援級の算数指導]] — 授業の組み立てに、研究の裏づけを足す
 - [[パタン/スモールステップ]] — 小さな段階に分け、必要なだけくり返す
 - [[パタン/操作物による概念形成]] — 具体物から図、式へ

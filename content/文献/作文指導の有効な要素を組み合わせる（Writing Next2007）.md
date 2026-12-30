@@ -5,7 +5,7 @@ year: 2007
 tags: [文献, 国語, 作文指導, ライティング・ワークショップ]
 literature_status: integrated
 ingested: 2026-10-16
-updated: 2026-11-04
+updated: 2026-12-31
 source: "Graham, S., & Perin, D. (2007). Writing next: Effective strategies to improve writing of adolescents in middle and high schools — A report to Carnegie Corporation of New York. Alliance for Excellent Education."
 source_check: 一部照合
 ---
@@ -45,6 +45,7 @@ Carnegie公開の原文PDF全77頁を非公開保存。本文pp. 3–5、13–17
 
 ## 関連するWikiページ
 
+- [[文献/書くのが得意な大人は、書きながら何を考えているかを、考えを声に出してもらって調べ、計画の教え方を考える（HayesとFlower1983）]] — 計画や推敲を大事にする考えの、もとになった大人の研究
 - [[パタン/ライティング・ワークショップ]] — 書く時間に、具体的な指導要素を組み込む。
 - [[パタン/推敲（Revision）]] — 見直すよう求めるだけでなく、方法を実演する。
 - [[パタン/ピアフィードバック]] — 作文の応答を、書き手が使える情報にする。

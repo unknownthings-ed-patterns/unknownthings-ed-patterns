@@ -5,7 +5,7 @@ year: 2006
 tags: [文献, 国語, 作文指導, 自己調整, ライティング・ワークショップ]
 literature_status: integrated
 ingested: 2026-10-22
-updated: 2026-12-30
+updated: 2026-12-31
 source: "Harris, K. R., Graham, S., & Mason, L. H. (2006). Improving the writing, knowledge, and motivation of struggling young writers: Effects of self-regulated strategy development with and without peer support. American Educational Research Journal, 43(2), 295–340. https://doi.org/10.3102/00028312043002295"
 source_check: 一部照合
 ---
@@ -46,6 +46,7 @@ Harris, K. R., Graham, S., & Mason, L. H. (2006). Improving the writing, knowled
 
 ## 関連するWikiページ
 
+- [[文献/書くのが得意な大人は、書きながら何を考えているかを、考えを声に出してもらって調べ、計画の教え方を考える（HayesとFlower1983）]] — 書くのが得意な大人が、計画で考えていたこと
 - [[文献/小2の意見文で、反対の意見への言い返しを、子どもの言葉からつくった型で書けるようになるまでを、5時間の授業で追う（小野田と松村2016）]] — 2年生が、子どもの言葉からつくった型で意見文を書く日本の実践
 - [[パタン/ライティング・ワークショップ]] — 日常の書く時間に、習得までの方略練習を接続する。
 - [[パタン/自己調整]] — 書く行動の改善と動機づけの変化を区別する。

@@ -5,7 +5,7 @@ year: 2022
 tags: [文献, 図に表せないか, 図解, 算数, 文章題, 学習方略, 根拠の強さ]
 literature_status: integrated
 ingested: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-30
 source: "Tolsberg, K., Põldre, S., & Kikas, E. (2022). Learner-generated drawing as a learning strategy. The effect of teacher-guided intervention program “Learning with Understanding” on composing drawings in math word problems in the primary grades. Frontiers in Education, 7, 962067."
 source_check: 原典照合
 ---
@@ -60,6 +60,7 @@ Tolsberg, K., Põldre, S., & Kikas, E. (2022). Learner-generated drawing as a le
 
 ## 関連するWikiページ
 
+- [[文献/割合の文章題で、大小を矢印で示し、線分図で答えを予想すると、小5は何をもとにするかを正しく捉えるかを、教科書どおりの学級と比べる（大地と宮田2024）]] — 割合の線分図を、日本の5年生が自分でかく授業
 - [[パタン/話す・描く・書く]] — 描くことを、考えて書くことへの道として位置づけるパタン
 - [[パタン/図に表せないか]] — 子どもが描く図
 - [[パタン/図解]] — 子どもが描く図

@@ -4,7 +4,7 @@ status: developing
 tags: [パタン, 国語, 作文指導, ライティング・ワークショップ, 出版, 共有]
 source: "Atwell, N.（1998）In the Middle. Heinemann. / Muschla, G.R.（2006）Writing Workshop Survival Kit, 2nd ed. Jossey-Bass. / Horn, M. & Giacobbe, M.E.（2007）Talking, Drawing, Writing. Stenhouse."
 related: []
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 # 作家の椅子（Author's Chair）
@@ -47,6 +47,7 @@ updated: 2026-12-28
 - [[実践/詩を紹介する・詩を創作する]] — 詩の紹介や自作詩を声に出して読み、読者の反応を受け取る。
 
 ## 関連パタン
+- [[文献/声が小さくて聞こえないと言われていた小3の一人が、学級で発表をやりとりできるようになるまでの1年を読む（本山2004）]] — 作品を読み、友だちの質問を受ける1年
 - [[パタン/共有の時間]] — 一人が読んで応える場に対し、学級全体の学びとして持ち寄る形を示す
 
 - [[パタン/ライティング・ワークショップ]] — 共有の小さな場を、書く授業全体の流れの中に位置づけられる
@@ -91,4 +92,5 @@ flowchart LR
 <!-- source-check: 自動生成。手で編集しない。文献ページの frontmatter の source_check から作る -->
 このページが引く文献を、本 Wiki が原典でどこまで確かめたかで分けた。くわしくは各文献ページの「書誌・確認した範囲」や「原文との照合」へ。
 
+- **原典照合**（原典にあたって、引用や要約を照らした）：[[文献/声が小さくて聞こえないと言われていた小3の一人が、学級で発表をやりとりできるようになるまでの1年を読む（本山2004）|本山2004]]
 - **一部照合**（原典の一部の章や頁だけを読んで確かめた）：[[文献/Teaching Elementary School Students to Be Effective Writers（Graham et al., 2012）|Graham et al., 2012]]

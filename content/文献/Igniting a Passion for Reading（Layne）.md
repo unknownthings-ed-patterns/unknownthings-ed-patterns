@@ -126,7 +126,7 @@ WILLのない読み手は、学校を出た瞬間に読書をやめる。WILLは
 
 ### 5. 読み聞かせ（Chapter 4）
 
-**Anderson et al.（1985）**：*Becoming a Nation of Readers* が、読み聞かせを「the single most important activity for building the knowledge required for eventual success in reading」と位置づけた（Layne の引用）。
+**Anderson et al.（1985）**：*Becoming a Nation of Readers* が、読み聞かせを「the single most important activity for building the knowledge required for eventual success in reading」と位置づけた（Layne の引用。原典の p. 23 で確かめた。家庭での読み聞かせの節の文で、「就学前の時期には、とくにそうである」と続く）。
 
 **Hoffman, Roser, Battle（1993）**：4年生以降、読み聞かせが急に減る——本来4年生以降こそ複雑なストーリー・語彙への入口として必要。
 
@@ -261,6 +261,7 @@ Dr. Constance L. Marks による円形ジャンルチャートを含む。Fictio
 ---
 
 ## 関連するWikiページ
+- [[文献/読む力を育てる家庭と教室の条件を、全米の読みの委員会がまとめる（Andersonほか1985）]] — 「ただ一つのいちばん大事な活動」の元の報告書
 
 - [[パタン/アリテラシー（読む意志）]] — 本書の中核概念を独立パタンとして展開
 - [[パタン/ブック・チャット]] — 教師がクラス全体の前で行う6〜8分の本の紹介・Book Chat Binder・生徒による発表

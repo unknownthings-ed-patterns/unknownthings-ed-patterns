@@ -247,6 +247,7 @@ Newkirk, T. (2000). Literacy and loneliness. *Ohio Journal of the English Langua
 ---
 
 ## 関連するWikiページ
+- [[文献/読むことと書くことを、人と文章のあいだで意味が生まれる出来事として捉える（Rosenblatt1988）]] — 本を味わう読みを、読む人の「構え」から説明した理論
 - [[パタン/Someday List（読みたい本リスト）]]
 - [[パタン/よい本の選び方（IPICK）]]
 

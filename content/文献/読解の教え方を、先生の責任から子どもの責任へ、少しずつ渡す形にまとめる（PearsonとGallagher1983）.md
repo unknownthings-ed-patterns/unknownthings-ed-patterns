@@ -18,7 +18,7 @@ source_check: 原典照合
 
 Pearson, P. D., & Gallagher, M. C. (1983). The instruction of reading comprehension (Technical Report No. 297). Center for the Study of Reading, University of Illinois.（ERIC ED236565）
 
-「段階的手放し」の元の論文として引かれる *Contemporary Educational Psychology*, 8, 317–344 の、**もとになった技術報告書**の本文を全部読んだ。雑誌版は手を入れた版だと報告書に書いてあり（p. 50）、雑誌版とは見比べていない。頁は報告書の頁。日本語訳は本Wiki。
+「段階的手放し」の元の論文として引かれる *Contemporary Educational Psychology*, 8, 317–344 の、**もとになった技術報告書**の本文を全部読んだ。雑誌版は手を入れた版だと報告書の巻頭に書いてあり、雑誌版とは見比べていない。頁は報告書の頁。日本語訳は本Wiki。
 
 ## 要約
 
